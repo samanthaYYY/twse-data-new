@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T09:20:58.128Z",
+  "generatedAt": "2026-12-01T10:20:32.989Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1841,8 +1841,7 @@
       "ret1": 8,
       "ret5": 15.7,
       "ret20": -12.8,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "abf-substrate",
@@ -1879,8 +1878,7 @@
       "ret1": 6.9,
       "ret5": 17.7,
       "ret20": -21.8,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "ccl",
@@ -1998,8 +1996,7 @@
       "ret1": 4.7,
       "ret5": 11.4,
       "ret20": -9.8,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     },
     {
       "theme": "passive-components",
@@ -2163,8 +2160,7 @@
       "ret1": 4.3,
       "ret5": 10,
       "ret20": -10.9,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "heavy-electric",
@@ -2315,8 +2311,7 @@
       "ret1": 1.8,
       "ret5": 1.1,
       "ret20": -8.7,
-      "stage": "latent",
-      "change": "ignite→latent"
+      "stage": "latent"
     },
     {
       "theme": "dry-bulk",
@@ -2443,8 +2438,7 @@
       "ret1": 0.2,
       "ret5": -1.5,
       "ret20": -8.7,
-      "stage": "latent",
-      "change": "ignite→latent"
+      "stage": "latent"
     },
     {
       "theme": "banks",
@@ -2758,8 +2752,7 @@
       "ret1": 3.5,
       "ret5": 9,
       "ret20": -4.5,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "glass-fabric",
@@ -2888,8 +2881,7 @@
       "ret1": 3.8,
       "ret5": 19.7,
       "ret20": 10.2,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     },
     {
       "theme": "pcb-board",
@@ -3101,8 +3093,7 @@
       "ret1": 7.4,
       "ret5": 10,
       "ret20": 14.5,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "machine-tools",
@@ -3145,8 +3136,7 @@
       "ret1": 5,
       "ret5": 6.4,
       "ret20": -11.1,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "adv-pkg-equipment",
@@ -3283,8 +3273,7 @@
       "ret1": 3.2,
       "ret5": 8.2,
       "ret20": -8.1,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "test-inspection-equipment",
@@ -3663,8 +3652,7 @@
       "ret1": 3.2,
       "ret5": 17,
       "ret20": -4.2,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     }
   ],
   "kbWarnings": []
