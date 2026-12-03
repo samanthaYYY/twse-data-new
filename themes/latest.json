@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T09:20:46.253Z",
+  "generatedAt": "2026-12-03T10:20:37.399Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1757,8 +1757,7 @@
       "ret1": 8.7,
       "ret5": 17.4,
       "ret20": -1.5,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "abf-substrate",
@@ -1817,8 +1816,7 @@
       "ret1": 9.9,
       "ret5": 22.1,
       "ret20": 0.3,
-      "stage": "overheat",
-      "change": "spread→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "silicon-wafer",
@@ -2627,8 +2625,7 @@
       "ret1": 2.4,
       "ret5": 13,
       "ret20": 0.9,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "glass-fabric",
@@ -2973,8 +2970,7 @@
       "ret1": 6.9,
       "ret5": 19.8,
       "ret20": 21.8,
-      "stage": "overheat",
-      "change": "ignite→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "machine-tools",
