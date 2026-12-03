@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:33:15.658Z",
+  "updatedAt": "2026-12-03T11:02:07.804Z",
   "sources": {
     "institutionalFlow": {
       "date": "20261203",
@@ -17,61 +17,61 @@
       "error": null
     },
     "monthlyRevenue": {
-      "fetchedAt": "2026-12-03T09:33:28.492Z",
+      "fetchedAt": "2026-12-03T11:02:19.799Z",
       "dataMonth": "2026-10",
       "error": null
     },
     "dividend": {
-      "fetchedAt": "2026-12-03T09:33:30.071Z",
+      "fetchedAt": "2026-12-03T11:02:20.978Z",
       "error": null
     },
     "valuation": {
-      "fetchedAt": "2026-12-03T09:33:31.236Z",
+      "fetchedAt": "2026-12-03T11:02:21.968Z",
       "date": "20261202",
       "error": null
     },
     "insiderHolding": {
-      "fetchedAt": "2026-12-03T09:33:33.000Z",
+      "fetchedAt": "2026-12-03T11:02:23.443Z",
       "dataMonth": "2026-10",
       "error": null
     },
     "institutionalFlowOTC": {
-      "fetchedAt": "2026-12-03T09:33:49.792Z",
+      "fetchedAt": "2026-12-03T11:02:32.818Z",
       "date": "20261203",
       "error": null
     },
     "marginTradingOTC": {
-      "fetchedAt": "2026-12-03T09:33:53.623Z",
+      "fetchedAt": "2026-12-03T11:02:34.920Z",
       "date": "20261202",
       "error": null
     },
     "monthlyRevenueOTC": {
-      "fetchedAt": "2026-12-03T09:33:59.222Z",
+      "fetchedAt": "2026-12-03T11:02:36.826Z",
       "dataMonth": "2026-10",
       "error": null
     },
     "dividendOTC": {
-      "fetchedAt": "2026-12-03T09:34:14.216Z",
+      "fetchedAt": "2026-12-03T11:02:46.399Z",
       "error": null
     },
     "valuationOTC": {
-      "fetchedAt": "2026-12-03T09:34:15.675Z",
-      "date": "20261202",
+      "fetchedAt": "2026-12-03T11:02:47.752Z",
+      "date": "20261203",
       "error": null
     },
     "foreignHoldingOTC": {
-      "fetchedAt": "2026-12-03T09:34:19.648Z",
-      "date": "20261202",
+      "fetchedAt": "2026-12-03T11:02:51.242Z",
+      "date": "20261203",
       "error": null
     },
     "insiderHoldingOTC": {
-      "fetchedAt": "2026-12-03T09:34:42.217Z",
+      "fetchedAt": "2026-12-03T11:03:03.826Z",
       "dataMonth": "2026-10",
       "error": null
     },
     "shareholdingDistribution": {
       "date": "20261127",
-      "fetchedAt": "2026-12-03T09:34:46.992Z",
+      "fetchedAt": "2026-12-03T11:03:07.488Z",
       "error": null
     }
   },
@@ -10053,15 +10053,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "158",
+        "Date": "1151203",
+        "Rank": "156",
         "SecuritiesCompanyCode": "1815",
         "CompanyName": "富喬",
         "NumberOfSharesIssued": "614627462",
-        "AvailableSharesForOC/FIToInvest": "518219154",
-        "CurrentlySharesOC/FIHeld": "96408308",
-        "PercentageOfAvailableInvestmentForOC/FI": "84.31%",
-        "PercentageOfSharesOC/FMIHeld": "15.68%",
+        "AvailableSharesForOC/FIToInvest": "515712943",
+        "CurrentlySharesOC/FIHeld": "98914519",
+        "PercentageOfAvailableInvestmentForOC/FI": "83.91%",
+        "PercentageOfSharesOC/FMIHeld": "16.09%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -10649,13 +10649,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "1815",
         "CompanyName": "富喬",
-        "PriceEarningRatio": "29.39",
+        "PriceEarningRatio": "32.32",
         "DividendPerShare": "1.00003420",
-        "YieldRatio": "0.83",
-        "PriceBookRatio": "5.09",
+        "YieldRatio": "0.75",
+        "PriceBookRatio": "5.60",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -47021,15 +47021,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "103",
         "SecuritiesCompanyCode": "3081",
         "CompanyName": "聯亞",
         "NumberOfSharesIssued": "101869004",
-        "AvailableSharesForOC/FIToInvest": "77943682",
-        "CurrentlySharesOC/FIHeld": "23925322",
-        "PercentageOfAvailableInvestmentForOC/FI": "76.51%",
-        "PercentageOfSharesOC/FMIHeld": "23.48%",
+        "AvailableSharesForOC/FIToInvest": "77820689",
+        "CurrentlySharesOC/FIHeld": "24048315",
+        "PercentageOfAvailableInvestmentForOC/FI": "76.39%",
+        "PercentageOfSharesOC/FMIHeld": "23.6%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -47489,13 +47489,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3081",
         "CompanyName": "聯亞",
-        "PriceEarningRatio": "106.19",
+        "PriceEarningRatio": "116.71",
         "DividendPerShare": "4.00000000",
-        "YieldRatio": "0.24",
-        "PriceBookRatio": "28.75",
+        "YieldRatio": "0.22",
+        "PriceBookRatio": "31.60",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -47655,15 +47655,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "24",
         "SecuritiesCompanyCode": "3105",
         "CompanyName": "穩懋",
         "NumberOfSharesIssued": "423940384",
-        "AvailableSharesForOC/FIToInvest": "222548039",
-        "CurrentlySharesOC/FIHeld": "201392345",
-        "PercentageOfAvailableInvestmentForOC/FI": "52.5%",
-        "PercentageOfSharesOC/FMIHeld": "47.5%",
+        "AvailableSharesForOC/FIToInvest": "223957267",
+        "CurrentlySharesOC/FIHeld": "199983117",
+        "PercentageOfAvailableInvestmentForOC/FI": "52.83%",
+        "PercentageOfSharesOC/FMIHeld": "47.17%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -48107,13 +48107,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3105",
         "CompanyName": "穩懋",
-        "PriceEarningRatio": "53.51",
+        "PriceEarningRatio": "58.06",
         "DividendPerShare": "2.00000000",
-        "YieldRatio": "0.35",
-        "PriceBookRatio": "5.28",
+        "YieldRatio": "0.33",
+        "PriceBookRatio": "5.73",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -48273,15 +48273,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "94",
+        "Date": "1151203",
+        "Rank": "93",
         "SecuritiesCompanyCode": "3211",
         "CompanyName": "順達",
         "NumberOfSharesIssued": "155479823",
-        "AvailableSharesForOC/FIToInvest": "117386905",
-        "CurrentlySharesOC/FIHeld": "38092918",
-        "PercentageOfAvailableInvestmentForOC/FI": "75.5%",
-        "PercentageOfSharesOC/FMIHeld": "24.5%",
+        "AvailableSharesForOC/FIToInvest": "117255293",
+        "CurrentlySharesOC/FIHeld": "38224530",
+        "PercentageOfAvailableInvestmentForOC/FI": "75.42%",
+        "PercentageOfSharesOC/FMIHeld": "24.58%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -48853,13 +48853,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3211",
         "CompanyName": "順達",
-        "PriceEarningRatio": "24.38",
+        "PriceEarningRatio": "25.80",
         "DividendPerShare": "11.46554000",
-        "YieldRatio": "5.79",
-        "PriceBookRatio": "3.27",
+        "YieldRatio": "5.47",
+        "PriceBookRatio": "3.46",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -49796,15 +49796,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "183",
+        "Date": "1151203",
+        "Rank": "181",
         "SecuritiesCompanyCode": "3260",
         "CompanyName": "威剛",
         "NumberOfSharesIssued": "356463418",
-        "AvailableSharesForOC/FIToInvest": "307304994",
-        "CurrentlySharesOC/FIHeld": "49158424",
-        "PercentageOfAvailableInvestmentForOC/FI": "86.21%",
-        "PercentageOfSharesOC/FMIHeld": "13.79%",
+        "AvailableSharesForOC/FIToInvest": "306503976",
+        "CurrentlySharesOC/FIHeld": "49959442",
+        "PercentageOfAvailableInvestmentForOC/FI": "85.98%",
+        "PercentageOfSharesOC/FMIHeld": "14.01%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -50328,13 +50328,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3260",
         "CompanyName": "威剛",
-        "PriceEarningRatio": "2.51",
+        "PriceEarningRatio": "2.59",
         "DividendPerShare": "17.00000000",
-        "YieldRatio": "6.22",
-        "PriceBookRatio": "1.86",
+        "YieldRatio": "6.03",
+        "PriceBookRatio": "1.91",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -50494,15 +50494,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "56",
         "SecuritiesCompanyCode": "3264",
         "CompanyName": "欣銓",
         "NumberOfSharesIssued": "490170076",
-        "AvailableSharesForOC/FIToInvest": "329936638",
-        "CurrentlySharesOC/FIHeld": "160233438",
-        "PercentageOfAvailableInvestmentForOC/FI": "67.31%",
-        "PercentageOfSharesOC/FMIHeld": "32.68%",
+        "AvailableSharesForOC/FIToInvest": "330623045",
+        "CurrentlySharesOC/FIHeld": "159547031",
+        "PercentageOfAvailableInvestmentForOC/FI": "67.45%",
+        "PercentageOfSharesOC/FMIHeld": "32.54%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -51122,13 +51122,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3264",
         "CompanyName": "欣銓",
-        "PriceEarningRatio": "19.49",
+        "PriceEarningRatio": "20.38",
         "DividendPerShare": "4.20000000",
-        "YieldRatio": "2.40",
-        "PriceBookRatio": "3.52",
+        "YieldRatio": "2.30",
+        "PriceBookRatio": "3.68",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -51288,15 +51288,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "141",
+        "Date": "1151203",
+        "Rank": "144",
         "SecuritiesCompanyCode": "3265",
         "CompanyName": "台星科",
         "NumberOfSharesIssued": "136261659",
-        "AvailableSharesForOC/FIToInvest": "112349074",
-        "CurrentlySharesOC/FIHeld": "23912585",
-        "PercentageOfAvailableInvestmentForOC/FI": "82.45%",
-        "PercentageOfSharesOC/FMIHeld": "17.54%",
+        "AvailableSharesForOC/FIToInvest": "112695791",
+        "CurrentlySharesOC/FIHeld": "23565868",
+        "PercentageOfAvailableInvestmentForOC/FI": "82.71%",
+        "PercentageOfSharesOC/FMIHeld": "17.29%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -51821,13 +51821,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3265",
         "CompanyName": "台星科",
-        "PriceEarningRatio": "18.36",
+        "PriceEarningRatio": "20.20",
         "DividendPerShare": "4.10000000",
-        "YieldRatio": "3.15",
-        "PriceBookRatio": "2.72",
+        "YieldRatio": "2.87",
+        "PriceBookRatio": "2.99",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -51987,15 +51987,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "95",
+        "Date": "1151203",
+        "Rank": "94",
         "SecuritiesCompanyCode": "3357",
         "CompanyName": "臺慶科",
         "NumberOfSharesIssued": "114936971",
-        "AvailableSharesForOC/FIToInvest": "86837789",
-        "CurrentlySharesOC/FIHeld": "28099182",
-        "PercentageOfAvailableInvestmentForOC/FI": "75.55%",
-        "PercentageOfSharesOC/FMIHeld": "24.44%",
+        "AvailableSharesForOC/FIToInvest": "86770288",
+        "CurrentlySharesOC/FIHeld": "28166683",
+        "PercentageOfAvailableInvestmentForOC/FI": "75.49%",
+        "PercentageOfSharesOC/FMIHeld": "24.5%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -52583,13 +52583,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3357",
         "CompanyName": "臺慶科",
-        "PriceEarningRatio": "12.85",
+        "PriceEarningRatio": "13.40",
         "DividendPerShare": "5.08481026",
-        "YieldRatio": "3.08",
-        "PriceBookRatio": "1.60",
+        "YieldRatio": "2.96",
+        "PriceBookRatio": "1.67",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -56099,15 +56099,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "60",
         "SecuritiesCompanyCode": "3680",
         "CompanyName": "家登",
         "NumberOfSharesIssued": "96041481",
-        "AvailableSharesForOC/FIToInvest": "67068411",
-        "CurrentlySharesOC/FIHeld": "28973070",
+        "AvailableSharesForOC/FIToInvest": "67062578",
+        "CurrentlySharesOC/FIHeld": "28978903",
         "PercentageOfAvailableInvestmentForOC/FI": "69.83%",
-        "PercentageOfSharesOC/FMIHeld": "30.16%",
+        "PercentageOfSharesOC/FMIHeld": "30.17%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -56557,13 +56557,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "3680",
         "CompanyName": "家登",
-        "PriceEarningRatio": "21.63",
+        "PriceEarningRatio": "22.65",
         "DividendPerShare": "6.89733964",
-        "YieldRatio": "1.80",
-        "PriceBookRatio": "2.93",
+        "YieldRatio": "1.72",
+        "PriceBookRatio": "3.07",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -59520,15 +59520,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "174",
         "SecuritiesCompanyCode": "4749",
         "CompanyName": "新應材",
         "NumberOfSharesIssued": "94732865",
-        "AvailableSharesForOC/FIToInvest": "81093679",
-        "CurrentlySharesOC/FIHeld": "13639186",
-        "PercentageOfAvailableInvestmentForOC/FI": "85.6%",
-        "PercentageOfSharesOC/FMIHeld": "14.39%",
+        "AvailableSharesForOC/FIToInvest": "81040859",
+        "CurrentlySharesOC/FIHeld": "13692006",
+        "PercentageOfAvailableInvestmentForOC/FI": "85.55%",
+        "PercentageOfSharesOC/FMIHeld": "14.45%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -59906,13 +59906,13 @@
       },
       "dividend": null,
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "4749",
         "CompanyName": "新應材",
-        "PriceEarningRatio": "44.28",
+        "PriceEarningRatio": "45.64",
         "DividendPerShare": "8.00000000",
-        "YieldRatio": "1.17",
-        "PriceBookRatio": "5.19",
+        "YieldRatio": "1.14",
+        "PriceBookRatio": "5.35",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -60072,15 +60072,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "98",
+        "Date": "1151203",
+        "Rank": "100",
         "SecuritiesCompanyCode": "4931",
         "CompanyName": "新盛力",
         "NumberOfSharesIssued": "65565761",
-        "AvailableSharesForOC/FIToInvest": "49872426",
-        "CurrentlySharesOC/FIHeld": "15693335",
-        "PercentageOfAvailableInvestmentForOC/FI": "76.06%",
-        "PercentageOfSharesOC/FMIHeld": "23.93%",
+        "AvailableSharesForOC/FIToInvest": "49983444",
+        "CurrentlySharesOC/FIHeld": "15582317",
+        "PercentageOfAvailableInvestmentForOC/FI": "76.23%",
+        "PercentageOfSharesOC/FMIHeld": "23.76%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -60396,13 +60396,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "4931",
         "CompanyName": "新盛力",
-        "PriceEarningRatio": "19.10",
+        "PriceEarningRatio": "20.96",
         "DividendPerShare": "2.50000000",
-        "YieldRatio": "1.68",
-        "PriceBookRatio": "5.47",
+        "YieldRatio": "1.53",
+        "PriceBookRatio": "6.00",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -61476,15 +61476,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "279",
+        "Date": "1151203",
+        "Rank": "277",
         "SecuritiesCompanyCode": "4973",
         "CompanyName": "廣穎",
         "NumberOfSharesIssued": "65264843",
-        "AvailableSharesForOC/FIToInvest": "59272316",
-        "CurrentlySharesOC/FIHeld": "5992527",
-        "PercentageOfAvailableInvestmentForOC/FI": "90.82%",
-        "PercentageOfSharesOC/FMIHeld": "9.18%",
+        "AvailableSharesForOC/FIToInvest": "59287842",
+        "CurrentlySharesOC/FIHeld": "5977001",
+        "PercentageOfAvailableInvestmentForOC/FI": "90.84%",
+        "PercentageOfSharesOC/FMIHeld": "9.15%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -61896,13 +61896,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "4973",
         "CompanyName": "廣穎",
-        "PriceEarningRatio": "3.42",
+        "PriceEarningRatio": "3.51",
         "DividendPerShare": "1.00000000",
-        "YieldRatio": "0.95",
-        "PriceBookRatio": "1.63",
+        "YieldRatio": "0.93",
+        "PriceBookRatio": "1.67",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -62062,15 +62062,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "81",
+        "Date": "1151203",
+        "Rank": "82",
         "SecuritiesCompanyCode": "4991",
         "CompanyName": "環宇-KY",
         "NumberOfSharesIssued": "121340705",
-        "AvailableSharesForOC/FIToInvest": "89891720",
-        "CurrentlySharesOC/FIHeld": "31448985",
-        "PercentageOfAvailableInvestmentForOC/FI": "74.08%",
-        "PercentageOfSharesOC/FMIHeld": "25.91%",
+        "AvailableSharesForOC/FIToInvest": "90232948",
+        "CurrentlySharesOC/FIHeld": "31107757",
+        "PercentageOfAvailableInvestmentForOC/FI": "74.36%",
+        "PercentageOfSharesOC/FMIHeld": "25.63%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -62482,13 +62482,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "4991",
         "CompanyName": "環宇-KY",
-        "PriceEarningRatio": "64.58",
+        "PriceEarningRatio": "69.93",
         "DividendPerShare": "0",
         "YieldRatio": "0.00",
-        "PriceBookRatio": "7.33",
+        "PriceBookRatio": "7.94",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -63169,15 +63169,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "246",
+        "Date": "1151203",
+        "Rank": "251",
         "SecuritiesCompanyCode": "5328",
         "CompanyName": "華容",
         "NumberOfSharesIssued": "172710724",
-        "AvailableSharesForOC/FIToInvest": "154825450",
-        "CurrentlySharesOC/FIHeld": "17885274",
-        "PercentageOfAvailableInvestmentForOC/FI": "89.64%",
-        "PercentageOfSharesOC/FMIHeld": "10.35%",
+        "AvailableSharesForOC/FIToInvest": "155078589",
+        "CurrentlySharesOC/FIHeld": "17632135",
+        "PercentageOfAvailableInvestmentForOC/FI": "89.79%",
+        "PercentageOfSharesOC/FMIHeld": "10.2%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -63589,13 +63589,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5328",
         "CompanyName": "華容",
-        "PriceEarningRatio": "50.00",
+        "PriceEarningRatio": "51.67",
         "DividendPerShare": "0.35000000",
-        "YieldRatio": "0.93",
-        "PriceBookRatio": "2.83",
+        "YieldRatio": "0.90",
+        "PriceBookRatio": "2.93",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -63755,15 +63755,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "52",
         "SecuritiesCompanyCode": "5347",
         "CompanyName": "世界",
         "NumberOfSharesIssued": "1878502192",
-        "AvailableSharesForOC/FIToInvest": "1248060449",
-        "CurrentlySharesOC/FIHeld": "630441743",
-        "PercentageOfAvailableInvestmentForOC/FI": "66.44%",
-        "PercentageOfSharesOC/FMIHeld": "33.56%",
+        "AvailableSharesForOC/FIToInvest": "1242383382",
+        "CurrentlySharesOC/FIHeld": "636118810",
+        "PercentageOfAvailableInvestmentForOC/FI": "66.14%",
+        "PercentageOfSharesOC/FMIHeld": "33.86%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -64271,13 +64271,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5347",
         "CompanyName": "世界",
-        "PriceEarningRatio": "23.13",
+        "PriceEarningRatio": "23.69",
         "DividendPerShare": "4.47377334",
-        "YieldRatio": "3.61",
-        "PriceBookRatio": "3.50",
+        "YieldRatio": "3.52",
+        "PriceBookRatio": "3.58",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -64437,15 +64437,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "50",
+        "Date": "1151203",
+        "Rank": "49",
         "SecuritiesCompanyCode": "5351",
         "CompanyName": "鈺創",
         "NumberOfSharesIssued": "328464781",
-        "AvailableSharesForOC/FIToInvest": "216421366",
-        "CurrentlySharesOC/FIHeld": "112043415",
-        "PercentageOfAvailableInvestmentForOC/FI": "65.89%",
-        "PercentageOfSharesOC/FMIHeld": "34.11%",
+        "AvailableSharesForOC/FIToInvest": "213594400",
+        "CurrentlySharesOC/FIHeld": "114870381",
+        "PercentageOfAvailableInvestmentForOC/FI": "65.03%",
+        "PercentageOfSharesOC/FMIHeld": "34.97%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -65049,13 +65049,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5351",
         "CompanyName": "鈺創",
-        "PriceEarningRatio": "6.50",
+        "PriceEarningRatio": "6.88",
         "DividendPerShare": "0",
         "YieldRatio": "0.00",
-        "PriceBookRatio": "3.17",
+        "PriceBookRatio": "3.36",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -65816,15 +65816,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "93",
+        "Date": "1151203",
+        "Rank": "91",
         "SecuritiesCompanyCode": "5425",
         "CompanyName": "台半",
         "NumberOfSharesIssued": "263485486",
-        "AvailableSharesForOC/FIToInvest": "198824413",
-        "CurrentlySharesOC/FIHeld": "64619418",
-        "PercentageOfAvailableInvestmentForOC/FI": "75.46%",
-        "PercentageOfSharesOC/FMIHeld": "24.52%",
+        "AvailableSharesForOC/FIToInvest": "198172624",
+        "CurrentlySharesOC/FIHeld": "65271207",
+        "PercentageOfAvailableInvestmentForOC/FI": "75.21%",
+        "PercentageOfSharesOC/FMIHeld": "24.77%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -66268,13 +66268,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5425",
         "CompanyName": "台半",
-        "PriceEarningRatio": "22.06",
+        "PriceEarningRatio": "23.05",
         "DividendPerShare": "2.02154968",
-        "YieldRatio": "2.86",
-        "PriceBookRatio": "2.14",
+        "YieldRatio": "2.73",
+        "PriceBookRatio": "2.24",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -67211,15 +67211,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "134",
         "SecuritiesCompanyCode": "5443",
         "CompanyName": "均豪",
         "NumberOfSharesIssued": "164746644",
-        "AvailableSharesForOC/FIToInvest": "134867501",
-        "CurrentlySharesOC/FIHeld": "29879143",
-        "PercentageOfAvailableInvestmentForOC/FI": "81.86%",
-        "PercentageOfSharesOC/FMIHeld": "18.13%",
+        "AvailableSharesForOC/FIToInvest": "134679251",
+        "CurrentlySharesOC/FIHeld": "30067393",
+        "PercentageOfAvailableInvestmentForOC/FI": "81.75%",
+        "PercentageOfSharesOC/FMIHeld": "18.25%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -67567,13 +67567,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5443",
         "CompanyName": "均豪",
-        "PriceEarningRatio": "25.11",
+        "PriceEarningRatio": "25.88",
         "DividendPerShare": "2.20000000",
-        "YieldRatio": "2.80",
-        "PriceBookRatio": "0.71",
+        "YieldRatio": "2.72",
+        "PriceBookRatio": "0.74",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -67733,15 +67733,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "427",
+        "Date": "1151203",
+        "Rank": "438",
         "SecuritiesCompanyCode": "5475",
         "CompanyName": "德宏",
         "NumberOfSharesIssued": "127127017",
-        "AvailableSharesForOC/FIToInvest": "120551670",
-        "CurrentlySharesOC/FIHeld": "6575347",
-        "PercentageOfAvailableInvestmentForOC/FI": "94.83%",
-        "PercentageOfSharesOC/FMIHeld": "5.17%",
+        "AvailableSharesForOC/FIToInvest": "121037809",
+        "CurrentlySharesOC/FIHeld": "6089208",
+        "PercentageOfAvailableInvestmentForOC/FI": "95.21%",
+        "PercentageOfSharesOC/FMIHeld": "4.78%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -68041,13 +68041,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5475",
         "CompanyName": "德宏",
-        "PriceEarningRatio": "47.03",
+        "PriceEarningRatio": "50.14",
         "DividendPerShare": "0",
         "YieldRatio": "0.00",
-        "PriceBookRatio": "15.15",
+        "PriceBookRatio": "16.15",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -68207,15 +68207,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "57",
         "SecuritiesCompanyCode": "5483",
         "CompanyName": "中美晶",
         "NumberOfSharesIssued": "641221651",
-        "AvailableSharesForOC/FIToInvest": "442771789",
-        "CurrentlySharesOC/FIHeld": "198449862",
-        "PercentageOfAvailableInvestmentForOC/FI": "69.05%",
-        "PercentageOfSharesOC/FMIHeld": "30.94%",
+        "AvailableSharesForOC/FIToInvest": "442347745",
+        "CurrentlySharesOC/FIHeld": "198873906",
+        "PercentageOfAvailableInvestmentForOC/FI": "68.99%",
+        "PercentageOfSharesOC/FMIHeld": "31.01%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -68686,13 +68686,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "5483",
         "CompanyName": "中美晶",
-        "PriceEarningRatio": "16.80",
+        "PriceEarningRatio": "17.48",
         "DividendPerShare": "3.50000000",
-        "YieldRatio": "2.36",
-        "PriceBookRatio": "1.35",
+        "YieldRatio": "2.27",
+        "PriceBookRatio": "1.40",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -71910,15 +71910,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "45",
+        "Date": "1151203",
+        "Rank": "43",
         "SecuritiesCompanyCode": "6147",
         "CompanyName": "頎邦",
         "NumberOfSharesIssued": "744577539",
-        "AvailableSharesForOC/FIToInvest": "462885231",
-        "CurrentlySharesOC/FIHeld": "281692308",
-        "PercentageOfAvailableInvestmentForOC/FI": "62.17%",
-        "PercentageOfSharesOC/FMIHeld": "37.83%",
+        "AvailableSharesForOC/FIToInvest": "459485461",
+        "CurrentlySharesOC/FIHeld": "285092078",
+        "PercentageOfAvailableInvestmentForOC/FI": "61.71%",
+        "PercentageOfSharesOC/FMIHeld": "38.28%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -72330,13 +72330,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6147",
         "CompanyName": "頎邦",
-        "PriceEarningRatio": "26.65",
+        "PriceEarningRatio": "27.57",
         "DividendPerShare": "2.80000000",
-        "YieldRatio": "1.93",
-        "PriceBookRatio": "1.81",
+        "YieldRatio": "1.87",
+        "PriceBookRatio": "1.87",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -72496,15 +72496,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "167",
         "SecuritiesCompanyCode": "6173",
         "CompanyName": "信昌電",
         "NumberOfSharesIssued": "160928000",
-        "AvailableSharesForOC/FIToInvest": "136424226",
-        "CurrentlySharesOC/FIHeld": "24503774",
-        "PercentageOfAvailableInvestmentForOC/FI": "84.77%",
-        "PercentageOfSharesOC/FMIHeld": "15.22%",
+        "AvailableSharesForOC/FIToInvest": "136669238",
+        "CurrentlySharesOC/FIHeld": "24258762",
+        "PercentageOfAvailableInvestmentForOC/FI": "84.93%",
+        "PercentageOfSharesOC/FMIHeld": "15.07%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -72884,13 +72884,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6173",
         "CompanyName": "信昌電",
-        "PriceEarningRatio": "25.43",
+        "PriceEarningRatio": "27.96",
         "DividendPerShare": "1.80000000",
-        "YieldRatio": "1.02",
-        "PriceBookRatio": "2.85",
+        "YieldRatio": "0.93",
+        "PriceBookRatio": "3.13",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -73050,15 +73050,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "83",
+        "Date": "1151203",
+        "Rank": "75",
         "SecuritiesCompanyCode": "6182",
         "CompanyName": "合晶",
         "NumberOfSharesIssued": "593601315",
-        "AvailableSharesForOC/FIToInvest": "441344600",
-        "CurrentlySharesOC/FIHeld": "152256715",
-        "PercentageOfAvailableInvestmentForOC/FI": "74.35%",
-        "PercentageOfSharesOC/FMIHeld": "25.64%",
+        "AvailableSharesForOC/FIToInvest": "436018971",
+        "CurrentlySharesOC/FIHeld": "157582344",
+        "PercentageOfAvailableInvestmentForOC/FI": "73.45%",
+        "PercentageOfSharesOC/FMIHeld": "26.54%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -73486,13 +73486,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6182",
         "CompanyName": "合晶",
-        "PriceEarningRatio": "235.67",
+        "PriceEarningRatio": "247.00",
         "DividendPerShare": "0",
         "YieldRatio": "0.00",
-        "PriceBookRatio": "2.56",
+        "PriceBookRatio": "2.69",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -74301,15 +74301,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "67",
+        "Date": "1151203",
+        "Rank": "65",
         "SecuritiesCompanyCode": "6217",
         "CompanyName": "中探針",
         "NumberOfSharesIssued": "117210018",
-        "AvailableSharesForOC/FIToInvest": "82892874",
-        "CurrentlySharesOC/FIHeld": "34317144",
-        "PercentageOfAvailableInvestmentForOC/FI": "70.72%",
-        "PercentageOfSharesOC/FMIHeld": "29.27%",
+        "AvailableSharesForOC/FIToInvest": "82591552",
+        "CurrentlySharesOC/FIHeld": "34618466",
+        "PercentageOfAvailableInvestmentForOC/FI": "70.46%",
+        "PercentageOfSharesOC/FMIHeld": "29.53%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -74705,13 +74705,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6217",
         "CompanyName": "中探針",
         "PriceEarningRatio": "N/A",
         "DividendPerShare": "0",
         "YieldRatio": "0.00",
-        "PriceBookRatio": "4.06",
+        "PriceBookRatio": "4.46",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -74871,15 +74871,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
+        "Date": "1151203",
         "Rank": "66",
         "SecuritiesCompanyCode": "6223",
         "CompanyName": "旺矽",
         "NumberOfSharesIssued": "97981309",
-        "AvailableSharesForOC/FIToInvest": "69111998",
-        "CurrentlySharesOC/FIHeld": "28869311",
-        "PercentageOfAvailableInvestmentForOC/FI": "70.54%",
-        "PercentageOfSharesOC/FMIHeld": "29.46%",
+        "AvailableSharesForOC/FIToInvest": "69152281",
+        "CurrentlySharesOC/FIHeld": "28829028",
+        "PercentageOfAvailableInvestmentForOC/FI": "70.58%",
+        "PercentageOfSharesOC/FMIHeld": "29.42%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -75291,13 +75291,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6223",
         "CompanyName": "旺矽",
-        "PriceEarningRatio": "80.79",
+        "PriceEarningRatio": "88.87",
         "DividendPerShare": "22.00000000",
-        "YieldRatio": "0.48",
-        "PriceBookRatio": "24.80",
+        "YieldRatio": "0.43",
+        "PriceBookRatio": "27.28",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -77351,15 +77351,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "55",
+        "Date": "1151203",
+        "Rank": "53",
         "SecuritiesCompanyCode": "6274",
         "CompanyName": "台燿",
         "NumberOfSharesIssued": "288813387",
-        "AvailableSharesForOC/FIToInvest": "194029110",
-        "CurrentlySharesOC/FIHeld": "94784277",
-        "PercentageOfAvailableInvestmentForOC/FI": "67.18%",
-        "PercentageOfSharesOC/FMIHeld": "32.81%",
+        "AvailableSharesForOC/FIToInvest": "191487478",
+        "CurrentlySharesOC/FIHeld": "97325909",
+        "PercentageOfAvailableInvestmentForOC/FI": "66.3%",
+        "PercentageOfSharesOC/FMIHeld": "33.69%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -77739,13 +77739,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6274",
         "CompanyName": "台燿",
-        "PriceEarningRatio": "27.49",
+        "PriceEarningRatio": "30.22",
         "DividendPerShare": "7.50657700",
-        "YieldRatio": "0.96",
-        "PriceBookRatio": "8.35",
+        "YieldRatio": "0.87",
+        "PriceBookRatio": "9.18",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -77905,15 +77905,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "85",
+        "Date": "1151203",
+        "Rank": "81",
         "SecuritiesCompanyCode": "6290",
         "CompanyName": "良維",
         "NumberOfSharesIssued": "169474550",
-        "AvailableSharesForOC/FIToInvest": "126266553",
-        "CurrentlySharesOC/FIHeld": "43207997",
-        "PercentageOfAvailableInvestmentForOC/FI": "74.5%",
-        "PercentageOfSharesOC/FMIHeld": "25.49%",
+        "AvailableSharesForOC/FIToInvest": "125995959",
+        "CurrentlySharesOC/FIHeld": "43478591",
+        "PercentageOfAvailableInvestmentForOC/FI": "74.35%",
+        "PercentageOfSharesOC/FMIHeld": "25.65%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -78277,13 +78277,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6290",
         "CompanyName": "良維",
-        "PriceEarningRatio": "16.42",
+        "PriceEarningRatio": "17.38",
         "DividendPerShare": "6.19234400",
-        "YieldRatio": "3.45",
-        "PriceBookRatio": "3.54",
+        "YieldRatio": "3.26",
+        "PriceBookRatio": "3.75",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -79581,15 +79581,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "372",
+        "Date": "1151203",
+        "Rank": "369",
         "SecuritiesCompanyCode": "6469",
         "CompanyName": "大樹",
         "NumberOfSharesIssued": "159104252",
-        "AvailableSharesForOC/FIToInvest": "148854616",
-        "CurrentlySharesOC/FIHeld": "10249636",
-        "PercentageOfAvailableInvestmentForOC/FI": "93.56%",
-        "PercentageOfSharesOC/FMIHeld": "6.44%",
+        "AvailableSharesForOC/FIToInvest": "148799087",
+        "CurrentlySharesOC/FIHeld": "10305165",
+        "PercentageOfAvailableInvestmentForOC/FI": "93.52%",
+        "PercentageOfSharesOC/FMIHeld": "6.47%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -79953,13 +79953,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6469",
         "CompanyName": "大樹",
-        "PriceEarningRatio": "16.95",
+        "PriceEarningRatio": "17.31",
         "DividendPerShare": "3.75718947",
-        "YieldRatio": "7.27",
-        "PriceBookRatio": "2.17",
+        "YieldRatio": "7.12",
+        "PriceBookRatio": "2.22",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -80699,15 +80699,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "176",
+        "Date": "1151203",
+        "Rank": "180",
         "SecuritiesCompanyCode": "6510",
         "CompanyName": "精測",
         "NumberOfSharesIssued": "32789022",
-        "AvailableSharesForOC/FIToInvest": "28102869",
-        "CurrentlySharesOC/FIHeld": "4686153",
-        "PercentageOfAvailableInvestmentForOC/FI": "85.71%",
-        "PercentageOfSharesOC/FMIHeld": "14.29%",
+        "AvailableSharesForOC/FIToInvest": "28188494",
+        "CurrentlySharesOC/FIHeld": "4600528",
+        "PercentageOfAvailableInvestmentForOC/FI": "85.97%",
+        "PercentageOfSharesOC/FMIHeld": "14.03%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -81103,13 +81103,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6510",
         "CompanyName": "精測",
-        "PriceEarningRatio": "53.18",
+        "PriceEarningRatio": "55.54",
         "DividendPerShare": "15.23489734",
-        "YieldRatio": "0.56",
-        "PriceBookRatio": "8.35",
+        "YieldRatio": "0.54",
+        "PriceBookRatio": "8.72",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -81838,15 +81838,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "311",
+        "Date": "1151203",
+        "Rank": "305",
         "SecuritiesCompanyCode": "6530",
         "CompanyName": "創威",
         "NumberOfSharesIssued": "33750000",
-        "AvailableSharesForOC/FIToInvest": "31050607",
-        "CurrentlySharesOC/FIHeld": "2699393",
-        "PercentageOfAvailableInvestmentForOC/FI": "92%",
-        "PercentageOfSharesOC/FMIHeld": "7.99%",
+        "AvailableSharesForOC/FIToInvest": "31013607",
+        "CurrentlySharesOC/FIHeld": "2736393",
+        "PercentageOfAvailableInvestmentForOC/FI": "91.89%",
+        "PercentageOfSharesOC/FMIHeld": "8.1%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -82162,13 +82162,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "6530",
         "CompanyName": "創威",
-        "PriceEarningRatio": "25.48",
+        "PriceEarningRatio": "26.72",
         "DividendPerShare": "2.00000000",
-        "YieldRatio": "3.14",
-        "PriceBookRatio": "4.44",
+        "YieldRatio": "2.99",
+        "PriceBookRatio": "4.66",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -85259,15 +85259,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "37",
+        "Date": "1151203",
+        "Rank": "36",
         "SecuritiesCompanyCode": "8069",
         "CompanyName": "元太",
         "NumberOfSharesIssued": "1154360555",
-        "AvailableSharesForOC/FIToInvest": "680666270",
-        "CurrentlySharesOC/FIHeld": "473694285",
-        "PercentageOfAvailableInvestmentForOC/FI": "58.96%",
-        "PercentageOfSharesOC/FMIHeld": "41.03%",
+        "AvailableSharesForOC/FIToInvest": "677568464",
+        "CurrentlySharesOC/FIHeld": "476792091",
+        "PercentageOfAvailableInvestmentForOC/FI": "58.7%",
+        "PercentageOfSharesOC/FMIHeld": "41.3%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -85823,13 +85823,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "8069",
         "CompanyName": "元太",
-        "PriceEarningRatio": "13.80",
+        "PriceEarningRatio": "14.42",
         "DividendPerShare": "5.88820682",
-        "YieldRatio": "4.79",
-        "PriceBookRatio": "1.73",
+        "YieldRatio": "4.58",
+        "PriceBookRatio": "1.80",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
@@ -86510,15 +86510,15 @@
         "_market": "TPEx"
       },
       "foreignHolding": {
-        "Date": "1151202",
-        "Rank": "79",
+        "Date": "1151203",
+        "Rank": "88",
         "SecuritiesCompanyCode": "8358",
         "CompanyName": "金居",
         "NumberOfSharesIssued": "252588000",
-        "AvailableSharesForOC/FIToInvest": "187058847",
-        "CurrentlySharesOC/FIHeld": "65529153",
-        "PercentageOfAvailableInvestmentForOC/FI": "74.06%",
-        "PercentageOfSharesOC/FMIHeld": "25.94%",
+        "AvailableSharesForOC/FIToInvest": "189304109",
+        "CurrentlySharesOC/FIHeld": "63283891",
+        "PercentageOfAvailableInvestmentForOC/FI": "74.95%",
+        "PercentageOfSharesOC/FMIHeld": "25.05%",
         "UpperLimitOfRegulatedInvestment": "100%",
         "Note": "",
         "_market": "TPEx"
@@ -86978,13 +86978,13 @@
         }
       ],
       "valuation": {
-        "Date": "1151202",
+        "Date": "1151203",
         "SecuritiesCompanyCode": "8358",
         "CompanyName": "金居",
-        "PriceEarningRatio": "38.55",
+        "PriceEarningRatio": "42.36",
         "DividendPerShare": "2.00000000",
-        "YieldRatio": "0.64",
-        "PriceBookRatio": "7.87",
+        "YieldRatio": "0.58",
+        "PriceBookRatio": "8.65",
         "_market": "TPEx"
       },
       "shareholdingDistribution": {
