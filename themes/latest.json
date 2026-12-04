@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T09:20:51.887Z",
+  "generatedAt": "2026-12-04T10:20:31.269Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1741,8 +1741,7 @@
       "ret1": -5.2,
       "ret5": 16.8,
       "ret20": 0.2,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "abf-substrate",
@@ -1798,8 +1797,7 @@
       "ret1": -1.1,
       "ret5": 24.7,
       "ret20": 8.8,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "silicon-wafer",
@@ -2312,8 +2310,7 @@
       "ret1": -0.4,
       "ret5": -0.5,
       "ret20": -11.8,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "biotech",
@@ -2618,8 +2615,7 @@
       "ret1": -0.6,
       "ret5": 13.1,
       "ret20": 4.9,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "glass-fabric",
@@ -2693,8 +2689,7 @@
       "ret1": -4.9,
       "ret5": 12.6,
       "ret20": 24.8,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "pcb-board",
@@ -3126,8 +3121,7 @@
       "ret1": 4.2,
       "ret5": 24.8,
       "ret20": 18.1,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "high-speed-io-ic",
@@ -3307,8 +3301,7 @@
       "ret1": -3.3,
       "ret5": 15.2,
       "ret20": 12.4,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     }
   ],
   "kbWarnings": []
