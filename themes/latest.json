@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T09:21:11.196Z",
+  "generatedAt": "2026-12-07T10:20:31.496Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1674,8 +1674,7 @@
       "ret1": -4.1,
       "ret5": 0.5,
       "ret20": -5.2,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "glass-fabric",
@@ -2122,8 +2121,7 @@
       "ret1": -1.7,
       "ret5": 13.5,
       "ret20": 8.1,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "high-speed-io-ic",
