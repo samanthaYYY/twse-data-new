@@ -1,7 +1,7 @@
 {
   "schema": "themes-kb",
   "v": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-05",
   "_說明": "題材卡。status：candidate 候選（程式或 Claude 提案，待確認）／active 活躍／archived 封存。role：indicator 指標股／direct 直接受惠／indirect 間接受惠／concept 概念。初版內容整理自 2026/09 SEMICON 研究與題材討論，代號請再確認；程式會自動檢查代號是否存在於全市場資料。 category：tech 科技／non-tech 非科技，只用於分類閱讀，不影響計算。 角色判定四問（2026/10 起）：1 現在有營收嗎；2 產品在量產、送樣還是研發；3 有沒有硬性證據；4 多久會反映在財報。direct＝已量產且營收占比明顯；indirect＝有營收但占比小或屬間接環節；concept＝研發、送樣、認證中，尚無營收；indicator＝市場用來判斷題材熱度的指標股，與營收占比無關。 選填欄位：exposure（營收曝險 high／low／none／unknown）、asOf（判定日期）、source（判定依據）。asOf 超過半年或出現送樣通過、接單等新聞時，應重新判定。同一檔股票可以屬於多張題材卡，各卡角色獨立判定。",
   "themes": [
     {
@@ -161,25 +161,57 @@
       ],
       "status": "active",
       "stage": null,
-      "evidence": null,
+      "evidence": "hard",
       "members": [
         {
           "code": "2383",
           "role": "indicator",
-          "note": "台光電"
+          "note": "台光電，高階 CCL 龍頭（M7 以上占營收 60–65%、M9 已出貨）；10 月營收年增 203%；低軌衛星 CCL 約占營收 6%",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "經濟日報 2026-10-05；companies.json 2026-10；candidate-research 2026-11-26"
         },
         {
           "code": "6274",
           "role": "direct",
-          "note": "台燿"
+          "note": "台燿，高速 CCL；10 月營收年增 127%；低軌衛星 CCL 約占營收 3%",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "companies.json 2026-10；candidate-research 2026-11-26"
         },
         {
           "code": "6213",
           "role": "direct",
-          "note": "聯茂"
+          "note": "聯茂，CCL；11 月營收 63.9 億元創新高、年增 113%（漲價＋AI），M9 超低損耗材料通過認證、M10 送樣",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "經濟日報 2026-12-04（11 月營收公告）"
+        },
+        {
+          "code": "6672",
+          "role": "direct",
+          "note": "騰輝電子-KY，CCL 廠；10 月營收年增 224%；2026-10 族群創高時同步走強",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "companies.json 2026-10；經濟日報 2026-10-05"
+        },
+        {
+          "code": "1303",
+          "role": "indirect",
+          "note": "南亞，電子材料含 CCL、玻纖布、銅箔，AI 伺服器 M6–M8 高階 CCL 訂單 Q4 放量、M10 送樣；占集團營收比重小（塑化為主）",
+          "exposure": "low",
+          "asOf": "2026-12-05",
+          "source": "經濟日報 2026-10-05"
         }
       ],
-      "category": "tech"
+      "category": "tech",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "evidence": "hard",
+          "note": "補證據等級與成員。硬性：聯茂 11 月營收 63.9 億元、年增 113%，公司稱漲價效益與 AI 需求（經濟日報 2026-12-04）；台光電、台燿 10 月營收年增 203%、127%。新增騰輝電子-KY（direct）、南亞（indirect，與玻纖布、HVLP、塑化卡共用，各卡角色獨立）。本週首次以族群出現（12/2 擴散、12/3 過熱）"
+        }
+      ]
     },
     {
       "id": "silicon-wafer",
@@ -323,7 +355,7 @@
       ],
       "status": "active",
       "stage": null,
-      "evidence": null,
+      "evidence": "semi-hard",
       "members": [
         {
           "code": "2327",
@@ -349,9 +381,32 @@
           "code": "6173",
           "role": "direct",
           "note": "信昌電"
+        },
+        {
+          "code": "3357",
+          "role": "direct",
+          "note": "臺慶科，電感（TLVR）；AI 營收約 14%（兩家美系 CSP ASIC 伺服器），車用約 4 成；10 月營收年增 43%",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "candidate-research 2026-11-22；companies.json 2026-10"
+        },
+        {
+          "code": "2472",
+          "role": "direct",
+          "note": "立隆電，鋁質電解電容；車用約 36%，AI 營收 Q3 >3%、Q4 估 6–8%，1/1 起漲價；10 月營收年增 61%",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "candidate-research 2026-11-22；companies.json 2026-10"
         }
       ],
-      "category": "tech"
+      "category": "tech",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "evidence": "semi-hard",
+          "note": "補證據等級與成員。半硬性：三星電機傳拒絕降價、TrendForce 估 AI 用 MLCC 缺口延續至 2027 上半年、日韓 2027 幾乎無新增產能（今周刊 2026-12-01）；國巨稱 Q4 稼動率 >95%（經濟日報 2026-12-04）。反向：消費性 MLCC Q4 ODM 訂單估季減 20–25%。新增臺慶科、立隆電（direct）"
+        }
+      ]
     },
     {
       "id": "ai-server-odm",
@@ -2574,6 +2629,37 @@
           "date": "2026-10-24",
           "evidence": "hard",
           "note": "補齊待查證成員的營收占比後達轉正標準；使用者確認，由 candidate 轉為 active"
+        }
+      ],
+      "category": "tech"
+    },
+    {
+      "id": "pcb-drill-bit",
+      "name": "PCB 耗材／鑽針",
+      "aliases": [
+        "鑽針",
+        "PCB 鑽針",
+        "drill bit",
+        "鍍膜鑽針"
+      ],
+      "status": "candidate",
+      "stage": null,
+      "evidence": "semi-hard",
+      "members": [
+        {
+          "code": "8021",
+          "role": "indicator",
+          "note": "尖點，全球前二大 PCB 鑽針廠，高階鍍膜鑽針用於 AI 伺服器高多層、厚板與 IC 載板；10 月營收年增 93.5% 創新高",
+          "exposure": "high",
+          "asOf": "2026-12-05",
+          "source": "CMoney 2026-12-01；companies.json 2026-10"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "evidence": "semi-hard",
+          "note": "候選卡建立：AI 伺服器板與載板走向高多層、厚板、極小孔徑，高階鍍膜鑽針耗用量增加；月營收為硬性，需求歸因為公司與媒體說法。目前只有 1 檔成員，雷達需 ≥2 檔核心成員異常才會離開潛伏，補齊同業前只作觀察。與 pcb-equipment（鑽孔機）區分：本卡為耗材"
         }
       ],
       "category": "tech"
