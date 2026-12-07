@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:20:31.269Z",
+  "generatedAt": "2026-12-07T04:41:41.843Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1771,7 +1771,7 @@
     {
       "theme": "ccl",
       "name": "CCL 銅箔基板",
-      "members": 3,
+      "members": 5,
       "anomalies": [
         "6213"
       ],
@@ -1780,7 +1780,7 @@
       ],
       "unattributed": [],
       "weighted": 1,
-      "totalWeight": 3,
+      "totalWeight": 4.5,
       "coreHit": true,
       "gate": "too_few",
       "roles": {
@@ -1792,11 +1792,17 @@
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "1303",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": -1.1,
-      "ret5": 24.7,
-      "ret20": 8.8,
+      "ret1": -1,
+      "ret5": 20.5,
+      "ret20": 7.3,
       "stage": "latent"
     },
     {
@@ -1876,12 +1882,12 @@
     {
       "theme": "passive-components",
       "name": "被動元件",
-      "members": 5,
+      "members": 7,
       "anomalies": [],
       "attributed": [],
       "unattributed": [],
       "weighted": 0,
-      "totalWeight": 5,
+      "totalWeight": 7,
       "coreHit": false,
       "gate": null,
       "roles": {},
@@ -1891,11 +1897,17 @@
           "signals": [
             "vol_surge"
           ]
+        },
+        {
+          "code": "3357",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": -4.4,
-      "ret5": 17,
-      "ret20": -0.9,
+      "ret1": -4.5,
+      "ret5": 15.1,
+      "ret20": 0.5,
       "stage": "latent"
     },
     {
@@ -3056,6 +3068,24 @@
       "ret1": -3.1,
       "ret5": 20,
       "ret20": -2.1,
+      "stage": "latent"
+    },
+    {
+      "theme": "pcb-drill-bit",
+      "name": "PCB 耗材／鑽針",
+      "members": 1,
+      "anomalies": [],
+      "attributed": [],
+      "unattributed": [],
+      "weighted": 0,
+      "totalWeight": 1,
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
+      "signaled": [],
+      "ret1": -6.6,
+      "ret5": 17.7,
+      "ret20": -1.8,
       "stage": "latent"
     },
     {
