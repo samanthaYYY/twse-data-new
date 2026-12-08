@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:38:45.144Z",
+  "generatedAt": "2026-12-08T09:20:28.772Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -2753,8 +2753,7 @@
       "ret1": -3.8,
       "ret5": 2.9,
       "ret20": 15.4,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     },
     {
       "theme": "machine-tools",
