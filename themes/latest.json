@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T09:21:45.119Z",
+  "generatedAt": "2026-12-11T10:20:34.885Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -2295,8 +2295,7 @@
       "ret1": -3.9,
       "ret5": -7.1,
       "ret20": 4.8,
-      "stage": "ignite",
-      "change": "spread→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "machine-tools",
@@ -2339,8 +2338,7 @@
       "ret1": -6.3,
       "ret5": -7.8,
       "ret20": -20.1,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "adv-pkg-equipment",
