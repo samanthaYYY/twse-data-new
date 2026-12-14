@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:21:23.889Z",
+  "generatedAt": "2026-12-14T10:21:50.745Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -2275,8 +2275,7 @@
       "ret1": -2.3,
       "ret5": -9,
       "ret20": -4.4,
-      "stage": "ignite",
-      "change": "latent→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "pcb-board",
@@ -2423,8 +2422,7 @@
       "ret1": 6,
       "ret5": 3.4,
       "ret20": 6.4,
-      "stage": "overheat",
-      "change": "ignite→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "machine-tools",
