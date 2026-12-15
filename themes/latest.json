@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T09:20:48.308Z",
+  "generatedAt": "2026-12-15T10:19:44.330Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -2341,8 +2341,7 @@
       "ret1": 1.1,
       "ret5": -2.3,
       "ret20": -12,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "renewables",
@@ -2655,8 +2654,7 @@
       "ret1": -1,
       "ret5": -12.2,
       "ret20": -3,
-      "stage": "latent",
-      "change": "ignite→latent"
+      "stage": "latent"
     },
     {
       "theme": "pcb-board",
