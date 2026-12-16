@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:21:10.780Z",
+  "generatedAt": "2026-12-16T10:19:37.072Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1835,8 +1835,7 @@
       "ret1": 3,
       "ret5": -17.6,
       "ret20": -20.3,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "abf-substrate",
@@ -1998,8 +1997,7 @@
       "ret1": 8.6,
       "ret5": -4.7,
       "ret20": -7.3,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "passive-components",
@@ -2366,8 +2364,7 @@
       "ret1": -0.6,
       "ret5": -2.6,
       "ret20": -1.2,
-      "stage": "ignite",
-      "change": "latent→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "cement",
@@ -2519,8 +2516,7 @@
       "ret1": 1.2,
       "ret5": -0.5,
       "ret20": -11.5,
-      "stage": "ignite",
-      "change": "overheat→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "renewables",
@@ -2850,8 +2846,7 @@
       "ret1": 3.3,
       "ret5": -6.4,
       "ret20": -3.3,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "pcb-board",
@@ -2885,8 +2880,7 @@
       "ret1": 4.4,
       "ret5": -12.2,
       "ret20": -12.4,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "flex-pcb",
@@ -3073,8 +3067,7 @@
       "ret1": 2,
       "ret5": -0.9,
       "ret20": -9.1,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "adv-pkg-equipment",
@@ -3126,8 +3119,7 @@
       "ret1": 2.6,
       "ret5": -8.8,
       "ret20": -14.2,
-      "stage": "ignite",
-      "change": "latent→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "test-interface",
@@ -3232,8 +3224,7 @@
       "ret1": 5.3,
       "ret5": -8,
       "ret20": -14.8,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "pcb-equipment",
@@ -3267,8 +3258,7 @@
       "ret1": 1.6,
       "ret5": -8.6,
       "ret20": -12.4,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "pcb-drill-bit",
@@ -3372,8 +3362,7 @@
       "ret1": 9.8,
       "ret5": 3.1,
       "ret20": 6.7,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "high-speed-io-ic",
