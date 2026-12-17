@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:19:37.072Z",
+  "generatedAt": "2026-12-17T03:33:58.750Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -558,9 +558,9 @@
     },
     {
       "code": "2883",
-      "name": "2883",
+      "name": "凱基金",
       "mkt": "T",
-      "industry": "未分類",
+      "industry": "金融保險業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -1350,9 +1350,9 @@
     },
     {
       "code": "2851",
-      "name": "2851",
+      "name": "中再保",
       "mkt": "T",
-      "industry": "未分類",
+      "industry": "金融保險業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1722,7 +1722,7 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／金融保險業／食品工業 等",
+      "label": "未知族群：金融保險業／食品工業／紡織纖維",
       "theme": null,
       "members": [
         "2883",
@@ -1735,7 +1735,6 @@
       "breadth": 0.74,
       "unknown": true,
       "industries": [
-        "未分類",
         "金融保險業",
         "食品工業",
         "紡織纖維"
