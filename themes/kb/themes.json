@@ -1,7 +1,7 @@
 {
   "schema": "themes-kb",
   "v": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-18",
   "_說明": "題材卡。status：candidate 候選（程式或 Claude 提案，待確認）／active 活躍／archived 封存。role：indicator 指標股／direct 直接受惠／indirect 間接受惠／concept 概念。初版內容整理自 2026/09 SEMICON 研究與題材討論，代號請再確認；程式會自動檢查代號是否存在於全市場資料。 category：tech 科技／non-tech 非科技，只用於分類閱讀，不影響計算。 角色判定四問（2026/10 起）：1 現在有營收嗎；2 產品在量產、送樣還是研發；3 有沒有硬性證據；4 多久會反映在財報。direct＝已量產且營收占比明顯；indirect＝有營收但占比小或屬間接環節；concept＝研發、送樣、認證中，尚無營收；indicator＝市場用來判斷題材熱度的指標股，與營收占比無關。 選填欄位：exposure（營收曝險 high／low／none／unknown）、asOf（判定日期）、source（判定依據）。asOf 超過半年或出現送樣通過、接單等新聞時，應重新判定。同一檔股票可以屬於多張題材卡，各卡角色獨立判定。",
   "themes": [
     {
@@ -1330,39 +1330,174 @@
       "aliases": [
         "機器人",
         "人形機器人",
-        "自動化"
+        "自動化",
+        "協作機器人",
+        "減速機",
+        "實體AI"
       ],
       "status": "active",
       "stage": null,
-      "evidence": null,
+      "evidence": "semi-hard",
       "category": "non-tech",
       "members": [
         {
           "code": "2049",
           "role": "indicator",
-          "note": "上銀"
+          "note": "上銀，滾珠螺桿、線性滑軌、諧波減速機；人形機器人下肢小型滾珠螺桿與線性滑軌已出貨美系大廠，公司預估 2026 年機器人營收占比逾 12%",
+          "exposure": "low",
+          "asOf": "2026-12-18",
+          "source": "經濟日報 2026-10-27（董事長卓文恒，JIMTOF）"
+        },
+        {
+          "code": "4585",
+          "role": "direct",
+          "note": "達明，協作型機器人本業（廣明轉投資）",
+          "exposure": "high",
+          "asOf": "2026-12-18",
+          "source": "公司本業；CMoney 2026-12-17 協作／服務機器人族群"
         },
         {
           "code": "1590",
           "role": "direct",
-          "note": "亞德客-KY"
+          "note": "亞德客-KY，氣動元件與自動化零組件本業",
+          "exposure": "high",
+          "asOf": "2026-12-18",
+          "source": "公司本業"
         },
         {
           "code": "2359",
           "role": "direct",
-          "note": "所羅門"
+          "note": "所羅門，3D 機器視覺與 AI 機器人整合，COMPUTEX 2026 展示雙足人形機器人；11 月營收年增 44%，但仍低於過去高峰",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報旺得富 2026-06-05；起漲K線 2026-12-10"
         },
         {
           "code": "4540",
           "role": "direct",
-          "note": "全球傳動"
+          "note": "全球傳動，滾珠螺桿；人形機器人用行星滾柱螺桿與靈巧手微小型滾珠螺桿，原規劃 2026 年開始出貨",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報 2025-07-17"
+        },
+        {
+          "code": "8374",
+          "role": "direct",
+          "note": "羅昇，自動化零組件通路與機器人系統整合，市場視為機器人指標股之一",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "科技新報 2024-12-17；CMoney 2026-12-17"
+        },
+        {
+          "code": "4583",
+          "role": "direct",
+          "note": "台灣精銳，精密行星減速機（機器人關節驅動模組關鍵元件），具一定全球市占",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "中央社 2024-12-17"
+        },
+        {
+          "code": "4576",
+          "role": "indirect",
+          "note": "大銀微系統，精密傳動與驅動器；11 月營收創新高主要來自半導體先進封裝檢測需求，機器人為延伸應用",
+          "exposure": "low",
+          "asOf": "2026-12-18",
+          "source": "三立 2026-12-10"
+        },
+        {
+          "code": "1597",
+          "role": "indirect",
+          "note": "直得，微型與大型線性滑軌；已推出微型六軸機械手臂、洽談機器人廠合作",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報 2025-07-17"
+        },
+        {
+          "code": "2464",
+          "role": "indirect",
+          "note": "盟立，自動化系統與諧波減速機布局；主力為半導體自動化搬運（與半導體設備零組件卡共用）",
+          "exposure": "low",
+          "asOf": "2026-12-18",
+          "source": "中央社 2024-12-17；工商時報 2026-12-18（外資 12/17 買超逾 7 億元）"
+        },
+        {
+          "code": "4571",
+          "role": "indirect",
+          "note": "鈞興-KY，精密齒輪本業（電動工具、園林工具），諧波減速器 2024 年第四季起量產",
+          "exposure": "low",
+          "asOf": "2026-12-18",
+          "source": "工商時報 2024-12-24"
+        },
+        {
+          "code": "6215",
+          "role": "indirect",
+          "note": "和椿，自動化設備與系統整合",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報旺得富 2026-06-05（族群同步上漲報導）"
+        },
+        {
+          "code": "6188",
+          "role": "indirect",
+          "note": "廣明，持有協作型機器人廠達明",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "公司轉投資；待查持股比例"
+        },
+        {
+          "code": "8234",
+          "role": "indirect",
+          "note": "新漢，工業電腦／邊緣 AI，市場歸為機器人大腦",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報旺得富 2026-12-08"
+        },
+        {
+          "code": "6166",
+          "role": "indirect",
+          "note": "凌華，工業電腦／邊緣 AI，市場歸為機器人大腦",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "工商時報旺得富 2026-12-08"
+        },
+        {
+          "code": "2233",
+          "role": "concept",
+          "note": "宇隆，精密零件加工，布局機器人諧波減速機",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "中央社 2024-12-17"
+        },
+        {
+          "code": "3023",
+          "role": "concept",
+          "note": "信邦，連接線束；公司預告人形機器人業務 2028 年後放量",
+          "exposure": "low",
+          "asOf": "2026-12-18",
+          "source": "三立 2026-12-10（信邦法說會）"
+        },
+        {
+          "code": "1536",
+          "role": "concept",
+          "note": "和大，電動車齒輪與傳動件，跨足機器人（與汽車零組件卡共用）",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "汽車零組件卡備註；三立 2026-12-17"
+        },
+        {
+          "code": "2365",
+          "role": "concept",
+          "note": "昆盈，周邊設備，市場歸為機器人概念股",
+          "exposure": "unknown",
+          "asOf": "2026-12-18",
+          "source": "科技新報 2024-12-17；三立 2026-12-17"
         },
         {
           "code": "3708",
           "role": "concept",
           "note": "上緯投控，AI 機器人新事業已開始貢獻但規模小",
           "exposure": "low",
-          "asOf": "2026-10-07",
+          "asOf": "2026-12-18",
           "source": "上緯投控法說會（旺得富 2026-05-12）"
         }
       ]
