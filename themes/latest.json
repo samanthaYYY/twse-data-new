@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T10:20:40.745Z",
+  "generatedAt": "2026-12-18T17:53:08.918Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -82,9 +82,9 @@
     },
     {
       "code": "6204",
-      "name": "6204",
+      "name": "艾華",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電子零組件業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout",
@@ -153,9 +153,9 @@
     },
     {
       "code": "7792",
-      "name": "7792",
+      "name": "安葆",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "其他電子業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout",
@@ -197,9 +197,9 @@
     },
     {
       "code": "4561",
-      "name": "4561",
+      "name": "健椿",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電機機械",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -220,9 +220,9 @@
     },
     {
       "code": "6907",
-      "name": "6907",
+      "name": "雅特力-KY",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -231,6 +231,7 @@
       "kind": "confirm",
       "score": 2.2,
       "tags": [
+        "KY",
         "低基期"
       ],
       "c": 117,
@@ -247,9 +248,9 @@
     },
     {
       "code": "5392",
-      "name": "5392",
+      "name": "能率",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "光電業",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -293,9 +294,9 @@
     },
     {
       "code": "3558",
-      "name": "3558",
+      "name": "神準",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -338,9 +339,9 @@
     },
     {
       "code": "6535",
-      "name": "6535",
+      "name": "順藥",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -361,9 +362,9 @@
     },
     {
       "code": "6874",
-      "name": "6874",
+      "name": "倍力",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "vol_surge_quiet",
         "flow_turn_buy"
@@ -477,9 +478,9 @@
     },
     {
       "code": "4577",
-      "name": "4577",
+      "name": "達航科技",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "其他電子業",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -524,9 +525,9 @@
     },
     {
       "code": "7714",
-      "name": "7714",
+      "name": "創泓科技",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "數位雲端",
       "signals": [
         "vol_surge_quiet",
         "flow_turn_buy"
@@ -591,9 +592,9 @@
     },
     {
       "code": "7402",
-      "name": "7402",
+      "name": "邑錡",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "光電業",
       "signals": [
         "vol_surge_quiet",
         "flow_turn_buy"
@@ -978,9 +979,9 @@
     },
     {
       "code": "3217",
-      "name": "3217",
+      "name": "優群",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電子零組件業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -1090,9 +1091,9 @@
     },
     {
       "code": "3260",
-      "name": "3260",
+      "name": "威剛",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -1162,9 +1163,9 @@
     },
     {
       "code": "3594",
-      "name": "3594",
+      "name": "磐儀",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "flow_turn_buy",
         "vol_surge"
@@ -1184,9 +1185,9 @@
     },
     {
       "code": "5508",
-      "name": "5508",
+      "name": "永信建",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "建材營造",
       "signals": [
         "low_base_breakout",
         "vol_surge"
@@ -1204,9 +1205,9 @@
     },
     {
       "code": "7777",
-      "name": "7777",
+      "name": "能率亞洲",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "其他",
       "signals": [
         "flow_turn_buy",
         "vol_surge"
@@ -1294,9 +1295,9 @@
     },
     {
       "code": "5474",
-      "name": "5474",
+      "name": "聰泰",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "flow_turn_buy",
         "vol_surge"
@@ -1412,7 +1413,7 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／電腦及週邊設備業／建材營造 等",
+      "label": "未知族群：生技醫療業／資訊服務業／建材營造 等",
       "theme": null,
       "members": [
         "6535",
@@ -1426,13 +1427,14 @@
         "2903",
         "2731"
       ],
-      "heat": 0.86,
+      "heat": 0.85,
       "breadth": 0.72,
       "unknown": true,
       "industries": [
-        "未分類",
-        "電腦及週邊設備業",
+        "生技醫療業",
+        "資訊服務業",
         "建材營造",
+        "電腦及週邊設備業",
         "航運業",
         "金融保險業",
         "貿易百貨",
@@ -1454,7 +1456,7 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：航運業／未分類／其他",
+      "label": "未知族群：航運業／光電業／其他",
       "theme": null,
       "members": [
         "2630",
@@ -1462,12 +1464,12 @@
         "8033",
         "2645"
       ],
-      "heat": 0.86,
+      "heat": 0.85,
       "breadth": 0.72,
       "unknown": true,
       "industries": [
         "航運業",
-        "未分類",
+        "光電業",
         "其他"
       ],
       "avgCorr": 0.72,
@@ -1497,7 +1499,7 @@
       "breadth": 0.77,
       "unknown": false,
       "industries": [
-        "未分類",
+        "其他電子業",
         "電機機械"
       ],
       "avgCorr": 0.77,
@@ -1520,7 +1522,7 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／光電業／電腦及週邊設備業",
+      "label": "未知族群：其他電子業／光電業／電腦及週邊設備業",
       "theme": null,
       "members": [
         "7792",
@@ -1531,7 +1533,7 @@
       "breadth": 0.71,
       "unknown": true,
       "industries": [
-        "未分類",
+        "其他電子業",
         "光電業",
         "電腦及週邊設備業"
       ],
@@ -1567,13 +1569,14 @@
         "8043",
         "6609"
       ],
-      "heat": 0.78,
+      "heat": 0.76,
       "breadth": 0.71,
       "unknown": false,
       "industries": [
         "其他電子業",
         "電機機械",
-        "未分類"
+        "半導體業",
+        "電子零組件業"
       ],
       "avgCorr": 0.71,
       "relatedThemes": [
@@ -1624,18 +1627,18 @@
         "1232",
         "6596"
       ],
-      "heat": 0.7,
+      "heat": 0.69,
       "breadth": 0.78,
       "unknown": true,
       "industries": [
         "金融保險業",
         "食品工業",
         "建材營造",
-        "未分類",
         "橡膠工業",
         "紡織纖維",
         "鋼鐵工業",
-        "其他"
+        "其他",
+        "文化創意業"
       ],
       "avgCorr": 0.78,
       "relatedThemes": [
@@ -1667,14 +1670,15 @@
         "2233",
         "7848"
       ],
-      "heat": 0.7,
+      "heat": 0.68,
       "breadth": 0.69,
       "unknown": false,
       "industries": [
-        "未分類",
         "電機機械",
         "電腦及週邊設備業",
-        "汽車工業"
+        "光電業",
+        "汽車工業",
+        "其他電子業"
       ],
       "avgCorr": 0.69,
       "relatedThemes": [
