@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T09:21:07.427Z",
+  "generatedAt": "2026-12-21T10:20:31.892Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1977,8 +1977,7 @@
       "ret1": 3.2,
       "ret5": 10,
       "ret20": 13.4,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "thermal",
@@ -2201,8 +2200,7 @@
       "ret1": 3.1,
       "ret5": 3.7,
       "ret20": -3.1,
-      "stage": "latent",
-      "change": "ignite→latent"
+      "stage": "latent"
     },
     {
       "theme": "container-shipping",
@@ -2437,8 +2435,7 @@
       "ret1": 1.2,
       "ret5": -3,
       "ret20": -8.6,
-      "stage": "ignite",
-      "change": "latent→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "biotech",
@@ -2663,8 +2660,7 @@
       "ret1": -0.5,
       "ret5": 4.3,
       "ret20": 14.3,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "bicycle",
@@ -2691,8 +2687,7 @@
       "ret1": -1.6,
       "ret5": 13.4,
       "ret20": 18.3,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     },
     {
       "theme": "auto-parts",
@@ -2962,8 +2957,7 @@
       "ret1": 1.8,
       "ret5": 8.4,
       "ret20": 22.4,
-      "stage": "overheat",
-      "change": "latent→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "pcb-board",
@@ -3120,8 +3114,7 @@
       "ret1": 5.5,
       "ret5": 12.4,
       "ret20": 46.5,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "machine-tools",
@@ -3161,8 +3154,7 @@
       "ret1": -3.2,
       "ret5": 10.6,
       "ret20": 17,
-      "stage": "spread",
-      "change": "overheat→spread"
+      "stage": "spread"
     },
     {
       "theme": "adv-pkg-equipment",
@@ -3347,8 +3339,7 @@
       "ret1": -1,
       "ret5": 9,
       "ret20": 13.9,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "pcb-drill-bit",
@@ -3615,8 +3606,7 @@
       "ret1": 8.6,
       "ret5": 14.3,
       "ret20": 16.9,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "mcu",
@@ -3656,8 +3646,7 @@
       "ret1": 3.1,
       "ret5": 11.3,
       "ret20": 13.2,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "quartz-frequency",
