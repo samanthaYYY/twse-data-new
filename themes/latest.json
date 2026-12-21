@@ -1,8 +1,8 @@
 {
   "schema": "themes-latest",
   "v": 1,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-21T02:43:30.231Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T09:21:07.427Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -26,16 +26,45 @@
     "_說明": "題材卡歸因（2026/10/09）。roleWeight：角色權重，用來算題材卡廣度；sharedMemberNeedsPeer：屬於多張卡的股票，需同卡核心成員也有訊號或同在一個共動群才採計；peerMustBeCore：同卡佐證成員須為 indicator／direct；stageNeedsCoreMember：離開潛伏需至少 1 檔 indicator／direct 異常；minDistinctMembers：離開潛伏的最少採計家數。enabled=false 回到舊算法。"
   },
   "counts": {
-    "universe": 1970,
-    "liquid": 943,
-    "anomalies": 162
+    "universe": 1966,
+    "liquid": 927,
+    "anomalies": 139
   },
   "anomalies": [
     {
-      "code": "2464",
-      "name": "盟立",
+      "code": "3645",
+      "name": "達邁",
       "mkt": "T",
-      "industry": "其他電子業",
+      "industry": "電子零組件業",
+      "signals": [
+        "flow_turn_buy",
+        "low_base_breakout",
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 3.7,
+      "tags": [
+        "低基期"
+      ],
+      "c": 47.65,
+      "ret1": 9.9,
+      "ret5": 15.4,
+      "vr": 2.36,
+      "flow5": 301,
+      "themes": [
+        "flex-pcb"
+      ],
+      "attributedThemes": [
+        "flex-pcb"
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "mkt": "T",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -44,24 +73,99 @@
       ],
       "kind": "confirm",
       "score": 2.7,
-      "tags": [],
-      "c": 198.5,
-      "ret1": 10,
-      "ret5": 19.2,
-      "vr": 3.08,
-      "flow5": 8666,
+      "tags": [
+        "追高區"
+      ],
+      "c": 139.5,
+      "ret1": 9.8,
+      "ret5": 39.5,
+      "vr": 6.68,
+      "flow5": 2674,
       "themes": [
-        "robotics",
-        "semi-equip-parts"
+        "robotics"
       ],
       "attributedThemes": [
-        "robotics",
-        "semi-equip-parts"
+        "robotics"
       ]
     },
     {
-      "code": "2630",
-      "name": "亞航",
+      "code": "2049",
+      "name": "上銀",
+      "mkt": "T",
+      "industry": "電機機械",
+      "signals": [
+        "flow_turn_buy",
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.7,
+      "tags": [
+        "追高區"
+      ],
+      "c": 382.5,
+      "ret1": 9.9,
+      "ret5": 34.7,
+      "vr": 3.84,
+      "flow5": 8163,
+      "themes": [
+        "robotics"
+      ],
+      "attributedThemes": [
+        "robotics"
+      ]
+    },
+    {
+      "code": "7805",
+      "name": "威聯通",
+      "mkt": "O",
+      "industry": "數位雲端",
+      "signals": [
+        "low_base_breakout",
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.7,
+      "tags": [],
+      "c": 397,
+      "ret1": 10,
+      "ret5": 12.3,
+      "vr": 3.11,
+      "flow5": 38,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "mkt": "T",
+      "industry": "紡織纖維",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.7,
+      "tags": [],
+      "c": 26.4,
+      "ret1": 1.3,
+      "ret5": 4.6,
+      "vr": 2.08,
+      "flow5": -314,
+      "themes": [
+        "textile"
+      ],
+      "attributedThemes": [
+        "textile"
+      ]
+    },
+    {
+      "code": "2617",
+      "name": "台航",
       "mkt": "T",
       "industry": "航運業",
       "signals": [
@@ -72,61 +176,170 @@
       "kind": "confirm",
       "score": 2.6,
       "tags": [],
-      "c": 32.15,
-      "ret1": 4,
-      "ret5": 13.4,
-      "vr": 2.95,
-      "flow5": -2538,
+      "c": 28.4,
+      "ret1": 4.2,
+      "ret5": 5,
+      "vr": 2.54,
+      "flow5": 160,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "6204",
-      "name": "6204",
-      "mkt": "O",
-      "industry": "未分類",
+      "code": "3592",
+      "name": "瑞鼎",
+      "mkt": "T",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout",
-        "vol_surge"
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.6,
+      "score": 2.5,
       "tags": [
         "低基期"
       ],
-      "c": 72.5,
-      "ret1": 5.7,
-      "ret5": 10,
-      "vr": 2.28,
-      "flow5": -14,
+      "c": 200,
+      "ret1": 7,
+      "ret5": 8.4,
+      "vr": 1.91,
+      "flow5": 91,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "8033",
-      "name": "雷虎",
+      "code": "4763",
+      "name": "材料*-KY",
       "mkt": "T",
-      "industry": "其他",
+      "industry": "化學工業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout",
-        "vol_surge"
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.6,
+      "score": 2.5,
+      "tags": [
+        "KY",
+        "低基期"
+      ],
+      "c": 32.7,
+      "ret1": 5.7,
+      "ret5": 8.8,
+      "vr": 1.57,
+      "flow5": 2311,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "9921",
+      "name": "巨大",
+      "mkt": "T",
+      "industry": "運動休閒",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_turn_buy"
+      ],
+      "kind": "early",
+      "score": 2.2,
       "tags": [],
-      "c": 128.5,
-      "ret1": 5.8,
-      "ret5": 17.9,
-      "vr": 2.22,
-      "flow5": -3246,
+      "c": 91.1,
+      "ret1": -2.4,
+      "ret5": 16.5,
+      "vr": 7.68,
+      "flow5": 1419,
       "themes": [
-        "defense"
+        "bicycle"
       ],
       "attributedThemes": [
-        "defense"
+        "bicycle"
       ]
+    },
+    {
+      "code": "3152",
+      "name": "璟德",
+      "mkt": "O",
+      "industry": "通信網路業",
+      "signals": [
+        "low_base_breakout",
+        "vol_surge",
+        "limit_up"
+      ],
+      "kind": "confirm",
+      "score": 2.2,
+      "tags": [],
+      "c": 200.5,
+      "ret1": 9.9,
+      "ret5": 12,
+      "vr": 2.18,
+      "flow5": 142,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3169",
+      "name": "亞信",
+      "mkt": "O",
+      "industry": "半導體業",
+      "signals": [
+        "flow_turn_buy",
+        "vol_surge",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.1,
+      "tags": [],
+      "c": 101,
+      "ret1": 5.1,
+      "ret5": 8.4,
+      "vr": 7.91,
+      "flow5": 195,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3380",
+      "name": "明泰",
+      "mkt": "T",
+      "industry": "通信網路業",
+      "signals": [
+        "flow_turn_buy",
+        "vol_surge",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.1,
+      "tags": [],
+      "c": 29.95,
+      "ret1": 7.9,
+      "ret5": 10.1,
+      "vr": 3.97,
+      "flow5": 881,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "4915",
+      "name": "致伸",
+      "mkt": "T",
+      "industry": "電子零組件業",
+      "signals": [
+        "low_base_breakout",
+        "vol_surge",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 2.1,
+      "tags": [
+        "低基期"
+      ],
+      "c": 45.05,
+      "ret1": 4.3,
+      "ret5": 9.2,
+      "vr": 2.79,
+      "flow5": -1382,
+      "themes": [],
+      "attributedThemes": []
     },
     {
       "code": "3717",
@@ -134,673 +347,210 @@
       "mkt": "T",
       "industry": "汽車工業",
       "signals": [
-        "flow_turn_buy",
         "low_base_breakout",
-        "vol_surge"
+        "vol_surge",
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.6,
+      "score": 2.1,
       "tags": [
         "低基期"
       ],
-      "c": 18.25,
-      "ret1": 3.1,
-      "ret5": 2.5,
-      "vr": 2.04,
-      "flow5": 921,
+      "c": 19.4,
+      "ret1": 6.3,
+      "ret5": 11.2,
+      "vr": 2.64,
+      "flow5": 640,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "7792",
-      "name": "7792",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "low_base_breakout",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 2.6,
-      "tags": [
-        "低基期"
-      ],
-      "c": 226.5,
-      "ret1": 5.3,
-      "ret5": 10.5,
-      "vr": 2,
-      "flow5": -24,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "2465",
-      "name": "麗臺",
+      "code": "2891",
+      "name": "中信金",
       "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "flow_turn_buy",
-        "low_base_breakout",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.6,
-      "tags": [],
-      "c": 112.5,
-      "ret1": 9.8,
-      "ret5": 17.9,
-      "vr": 1.91,
-      "flow5": 764,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "4561",
-      "name": "4561",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 49.3,
-      "ret1": 9.9,
-      "ret5": 20.1,
-      "vr": 7.3,
-      "flow5": 308,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6907",
-      "name": "6907",
-      "mkt": "O",
-      "industry": "未分類",
+      "industry": "金融保險業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
-        "limit_up"
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.2,
+      "score": 2.1,
       "tags": [
         "低基期"
       ],
-      "c": 117,
-      "ret1": 9.9,
-      "ret5": 19.3,
-      "vr": 7.2,
-      "flow5": -395,
+      "c": 55.3,
+      "ret1": 4.7,
+      "ret5": -3.3,
+      "vr": 2.62,
+      "flow5": -150892,
       "themes": [
-        "mcu"
+        "banks"
       ],
       "attributedThemes": [
-        "mcu"
+        "banks"
       ]
     },
     {
-      "code": "5392",
-      "name": "5392",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 36.75,
-      "ret1": 9.7,
-      "ret5": 20.1,
-      "vr": 6.26,
-      "flow5": 406,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6206",
-      "name": "飛捷",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 129,
-      "ret1": 9.8,
-      "ret5": 24,
-      "vr": 5.88,
-      "flow5": 729,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "3558",
-      "name": "3558",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 108.5,
-      "ret1": 9.8,
-      "ret5": 21.2,
-      "vr": 4.05,
-      "flow5": 183,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "mkt": "T",
-      "industry": "生技醫療業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 47.15,
-      "ret1": 2.1,
-      "ret5": 20.9,
-      "vr": 4,
-      "flow5": 3090,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6535",
-      "name": "6535",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 75.9,
-      "ret1": 10,
-      "ret5": 8.9,
-      "vr": 3.03,
-      "flow5": -84,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6874",
-      "name": "6874",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "注意股",
-        "追高區"
-      ],
-      "c": 85.5,
-      "ret1": -2.7,
-      "ret5": 20.4,
-      "vr": 2.9,
-      "flow5": 17,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6277",
-      "name": "宏正",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [],
-      "c": 80.8,
-      "ret1": 1.9,
-      "ret5": 19,
-      "vr": 2.82,
-      "flow5": -775,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "5203",
-      "name": "訊連",
-      "mkt": "T",
-      "industry": "資訊服務業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [],
-      "c": 66.5,
-      "ret1": -1.5,
-      "ret5": 16.3,
-      "vr": 2.74,
-      "flow5": -20,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6166",
-      "name": "凌華",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
-      ],
-      "kind": "confirm",
-      "score": 2.2,
-      "tags": [
-        "追高區"
-      ],
-      "c": 127,
-      "ret1": 10,
-      "ret5": 32.6,
-      "vr": 2.72,
-      "flow5": 443,
-      "themes": [
-        "robotics"
-      ],
-      "attributedThemes": [
-        "robotics"
-      ]
-    },
-    {
-      "code": "2449",
-      "name": "京元電子",
+      "code": "4968",
+      "name": "立積",
       "mkt": "T",
       "industry": "半導體業",
       "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "低基期"
-      ],
-      "c": 171,
-      "ret1": -0.6,
-      "ret5": 4.6,
-      "vr": 2.68,
-      "flow5": 4757,
-      "themes": [
-        "osat"
-      ],
-      "attributedThemes": [
-        "osat"
-      ]
-    },
-    {
-      "code": "4577",
-      "name": "4577",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
+        "low_base_breakout",
+        "limit_up",
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.2,
+      "score": 2.1,
       "tags": [],
-      "c": 106,
-      "ret1": 9.5,
-      "ret5": 13.2,
-      "vr": 2.61,
-      "flow5": 119,
-      "themes": [
-        "pcb-equipment"
-      ],
-      "attributedThemes": [
-        "pcb-equipment"
-      ]
-    },
-    {
-      "code": "2371",
-      "name": "大同",
-      "mkt": "T",
-      "industry": "電機機械",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "低基期"
-      ],
-      "c": 25.1,
-      "ret1": 0.8,
-      "ret5": 5.9,
-      "vr": 2.58,
-      "flow5": 3660,
+      "c": 81.1,
+      "ret1": 9.9,
+      "ret5": 18.9,
+      "vr": 1.9,
+      "flow5": 537,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "7714",
-      "name": "7714",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [],
-      "c": 214,
-      "ret1": 2.6,
-      "ret5": 11.5,
-      "vr": 2.42,
-      "flow5": 221,
-      "themes": [
-        "it-security-cloud"
-      ],
-      "attributedThemes": [
-        "it-security-cloud"
-      ]
-    },
-    {
-      "code": "4562",
-      "name": "穎漢",
+      "code": "6962",
+      "name": "奕力-KY",
       "mkt": "T",
-      "industry": "電機機械",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
-        "vol_surge",
-        "limit_up"
+        "low_base_breakout"
+      ],
+      "kind": "early",
+      "score": 2,
+      "tags": [
+        "KY"
+      ],
+      "c": 28.15,
+      "ret1": 6.8,
+      "ret5": 10.4,
+      "vr": 1.92,
+      "flow5": 1479,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "5608",
+      "name": "四維航",
+      "mkt": "T",
+      "industry": "航運業",
+      "signals": [
+        "flow_turn_buy",
+        "low_base_breakout"
+      ],
+      "kind": "early",
+      "score": 2,
+      "tags": [],
+      "c": 14.6,
+      "ret1": 5,
+      "ret5": 5.8,
+      "vr": 1.72,
+      "flow5": 675,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2880",
+      "name": "華南金",
+      "mkt": "T",
+      "industry": "金融保險業",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 2.2,
+      "score": 1.7,
+      "tags": [
+        "低基期"
+      ],
+      "c": 36,
+      "ret1": -2.7,
+      "ret5": -13.8,
+      "vr": 6.83,
+      "flow5": -33595,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "6263",
+      "name": "普萊德",
+      "mkt": "O",
+      "industry": "通信網路業",
+      "signals": [
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
       "tags": [],
-      "c": 30.3,
+      "c": 198.5,
       "ret1": 10,
-      "ret5": 16.3,
-      "vr": 2.35,
-      "flow5": 239,
+      "ret5": 16.1,
+      "vr": 5.01,
+      "flow5": 704,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "1312",
-      "name": "國喬",
-      "mkt": "T",
-      "industry": "塑膠工業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "低基期"
-      ],
-      "c": 10.65,
-      "ret1": 2.9,
-      "ret5": 4.9,
-      "vr": 2.07,
-      "flow5": 3703,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "7402",
-      "name": "7402",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_turn_buy"
-      ],
-      "kind": "early",
-      "score": 2.2,
-      "tags": [
-        "低基期"
-      ],
-      "c": 70,
-      "ret1": 2.5,
-      "ret5": 8.5,
-      "vr": 2.03,
-      "flow5": -198,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "mkt": "T",
-      "industry": "電子通路業",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 2.1,
-      "tags": [],
-      "c": 194,
-      "ret1": 4.3,
-      "ret5": 18.3,
-      "vr": 4.12,
-      "flow5": 6146,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "mkt": "T",
-      "industry": "電機機械",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 2.1,
-      "tags": [
-        "追高區"
-      ],
-      "c": 348,
-      "ret1": 8.6,
-      "ret5": 21,
-      "vr": 3.83,
-      "flow5": 3939,
-      "themes": [
-        "robotics"
-      ],
-      "attributedThemes": [
-        "robotics"
-      ]
-    },
-    {
-      "code": "2382",
-      "name": "廣達",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 2.1,
-      "tags": [],
-      "c": 281,
-      "ret1": 3.9,
-      "ret5": 7.5,
-      "vr": 3.63,
-      "flow5": 9190,
-      "themes": [
-        "ai-server-odm"
-      ],
-      "attributedThemes": [
-        "ai-server-odm"
-      ]
-    },
-    {
-      "code": "2352",
-      "name": "佳世達",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 2.1,
-      "tags": [],
-      "c": 27.2,
-      "ret1": 5.6,
-      "ret5": 6.5,
-      "vr": 2.2,
-      "flow5": 6866,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "4590",
-      "name": "富田-創",
-      "mkt": "T",
-      "industry": "電機機械",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 2.1,
-      "tags": [],
-      "c": 72.9,
-      "ret1": 8.3,
-      "ret5": 9.6,
-      "vr": 2.2,
-      "flow5": 336,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "5388",
-      "name": "中磊",
+      "code": "3596",
+      "name": "智易",
       "mkt": "T",
       "industry": "通信網路業",
       "signals": [
-        "vol_surge_quiet",
-        "trust_first_buy"
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
       ],
-      "kind": "early",
-      "score": 2,
-      "tags": [],
-      "c": 77.1,
-      "ret1": 1,
-      "ret5": 11.4,
-      "vr": 4.68,
-      "flow5": 9363,
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [
+        "追高區"
+      ],
+      "c": 172.5,
+      "ret1": 9.9,
+      "ret5": 19.8,
+      "vr": 4.75,
+      "flow5": 2635,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "2731",
-      "name": "雄獅",
+      "code": "2464",
+      "name": "盟立",
       "mkt": "T",
-      "industry": "觀光餐旅",
+      "industry": "其他電子業",
       "signals": [
-        "flow_turn_buy",
-        "low_base_breakout"
+        "vol_surge_quiet",
+        "flow_streak_buy"
       ],
-      "kind": "early",
-      "score": 2,
-      "tags": [],
-      "c": 132.5,
-      "ret1": 3.9,
-      "ret5": 2.7,
-      "vr": 1.82,
-      "flow5": -116,
-      "themes": [
-        "tourism-dining"
-      ],
-      "attributedThemes": [
-        "tourism-dining"
-      ]
-    },
-    {
-      "code": "1528",
-      "name": "恩德",
-      "mkt": "T",
-      "industry": "電機機械",
-      "signals": [
-        "flow_turn_buy",
-        "low_base_breakout"
-      ],
-      "kind": "early",
-      "score": 2,
+      "kind": "confirm",
+      "score": 1.7,
       "tags": [
-        "低基期"
+        "追高區"
       ],
-      "c": 20.8,
-      "ret1": 6.1,
-      "ret5": 7.8,
-      "vr": 1.75,
-      "flow5": 464,
+      "c": 195.5,
+      "ret1": -1.5,
+      "ret5": 25.7,
+      "vr": 4.73,
+      "flow5": 9347,
       "themes": [
-        "machine-tools",
-        "pcb-equipment"
+        "robotics",
+        "semi-equip-parts"
       ],
       "attributedThemes": [
-        "machine-tools",
-        "pcb-equipment"
+        "robotics",
+        "semi-equip-parts"
       ]
     },
     {
-      "code": "5258",
-      "name": "虹堡",
+      "code": "3005",
+      "name": "神基",
       "mkt": "T",
       "industry": "電腦及週邊設備業",
       "signals": [
@@ -813,13 +563,60 @@
       "tags": [
         "追高區"
       ],
-      "c": 56.9,
-      "ret1": 9.8,
-      "ret5": 20.6,
-      "vr": 6.51,
-      "flow5": 3108,
+      "c": 121,
+      "ret1": 10,
+      "ret5": 16.9,
+      "vr": 3.93,
+      "flow5": 4630,
       "themes": [],
       "attributedThemes": []
+    },
+    {
+      "code": "5388",
+      "name": "中磊",
+      "mkt": "T",
+      "industry": "通信網路業",
+      "signals": [
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [
+        "追高區"
+      ],
+      "c": 84.8,
+      "ret1": 10,
+      "ret5": 17.8,
+      "vr": 3.75,
+      "flow5": 10132,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "mkt": "T",
+      "industry": "建材營造",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [],
+      "c": 107,
+      "ret1": 0.5,
+      "ret5": 8.2,
+      "vr": 3.05,
+      "flow5": 8515,
+      "themes": [
+        "construction"
+      ],
+      "attributedThemes": [
+        "construction"
+      ]
     },
     {
       "code": "6890",
@@ -836,33 +633,51 @@
         "KY",
         "低基期"
       ],
-      "c": 116.5,
-      "ret1": 0,
-      "ret5": -6.4,
-      "vr": 4.09,
-      "flow5": -1181,
+      "c": 113.5,
+      "ret1": -2.6,
+      "ret5": -6.6,
+      "vr": 2.98,
+      "flow5": -1352,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "2850",
-      "name": "新產",
+      "code": "8926",
+      "name": "台汽電",
       "mkt": "T",
-      "industry": "金融保險業",
+      "industry": "油電燃氣業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
       ],
       "kind": "confirm",
       "score": 1.7,
-      "tags": [
-        "低基期"
+      "tags": [],
+      "c": 54.9,
+      "ret1": 0.4,
+      "ret5": 14.5,
+      "vr": 2.87,
+      "flow5": 7407,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "mkt": "T",
+      "industry": "電子通路業",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
       ],
-      "c": 142,
-      "ret1": 1.8,
-      "ret5": -1.4,
-      "vr": 4.06,
-      "flow5": -397,
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [],
+      "c": 188.5,
+      "ret1": -2.8,
+      "ret5": 13.2,
+      "vr": 2.73,
+      "flow5": 4897,
       "themes": [],
       "attributedThemes": []
     },
@@ -880,11 +695,11 @@
       "tags": [
         "低基期"
       ],
-      "c": 42.15,
-      "ret1": -1.4,
-      "ret5": -1.7,
-      "vr": 3.82,
-      "flow5": 4579,
+      "c": 42.3,
+      "ret1": 0.4,
+      "ret5": -2.1,
+      "vr": 2.68,
+      "flow5": 5822,
       "themes": [],
       "attributedThemes": []
     },
@@ -900,19 +715,41 @@
       "kind": "confirm",
       "score": 1.7,
       "tags": [],
-      "c": 75.2,
-      "ret1": -1.1,
-      "ret5": 3.7,
-      "vr": 3.49,
-      "flow5": -834,
+      "c": 76.4,
+      "ret1": 1.6,
+      "ret5": 7.8,
+      "vr": 2.55,
+      "flow5": 166,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "2451",
-      "name": "創見",
+      "code": "2845",
+      "name": "遠東銀",
       "mkt": "T",
-      "industry": "半導體業",
+      "industry": "金融保險業",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [
+        "低基期"
+      ],
+      "c": 11.5,
+      "ret1": 0.4,
+      "ret5": -2.1,
+      "vr": 2.47,
+      "flow5": -29921,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "1232",
+      "name": "大統益",
+      "mkt": "T",
+      "industry": "食品工業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -920,11 +757,53 @@
       "kind": "confirm",
       "score": 1.7,
       "tags": [],
-      "c": 260.5,
-      "ret1": -1.5,
-      "ret5": 19.2,
-      "vr": 3.3,
-      "flow5": 2712,
+      "c": 181,
+      "ret1": 2.5,
+      "ret5": 5.2,
+      "vr": 2.38,
+      "flow5": 613,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "9939",
+      "name": "宏全",
+      "mkt": "T",
+      "industry": "其他",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [],
+      "c": 135,
+      "ret1": 2.7,
+      "ret5": 9.8,
+      "vr": 2.27,
+      "flow5": 3286,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "6715",
+      "name": "嘉基",
+      "mkt": "T",
+      "industry": "電子零組件業",
+      "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [
+        "低基期"
+      ],
+      "c": 205,
+      "ret1": -1,
+      "ret5": -11.1,
+      "vr": 2.24,
+      "flow5": 85,
       "themes": [],
       "attributedThemes": []
     },
@@ -934,7 +813,8 @@
       "mkt": "T",
       "industry": "通信網路業",
       "signals": [
-        "vol_surge_quiet",
+        "vol_surge",
+        "limit_up",
         "flow_streak_buy"
       ],
       "kind": "confirm",
@@ -942,11 +822,11 @@
       "tags": [
         "追高區"
       ],
-      "c": 252,
-      "ret1": -1.4,
-      "ret5": 27.3,
-      "vr": 3.08,
-      "flow5": 19747,
+      "c": 277,
+      "ret1": 9.9,
+      "ret5": 35.5,
+      "vr": 2.17,
+      "flow5": 29824,
       "themes": [
         "leo-satellite"
       ],
@@ -968,294 +848,85 @@
       "tags": [
         "低基期"
       ],
-      "c": 85.2,
-      "ret1": 0.6,
-      "ret5": 6.8,
-      "vr": 2.98,
-      "flow5": 4839,
+      "c": 86.1,
+      "ret1": 1.1,
+      "ret5": 7.6,
+      "vr": 2.07,
+      "flow5": 2945,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "3217",
-      "name": "3217",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "低基期"
-      ],
-      "c": 98.1,
-      "ret1": 0.3,
-      "ret5": 2.2,
-      "vr": 2.73,
-      "flow5": 269,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "千元股"
-      ],
-      "c": 1600,
-      "ret1": 2.2,
-      "ret5": 14.3,
-      "vr": 2.49,
-      "flow5": 1325,
-      "themes": [
-        "ai-server-odm"
-      ],
-      "attributedThemes": [
-        "ai-server-odm"
-      ]
-    },
-    {
-      "code": "2347",
-      "name": "聯強",
-      "mkt": "T",
-      "industry": "電子通路業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "低基期"
-      ],
-      "c": 73.9,
-      "ret1": -1.3,
-      "ret5": 5,
-      "vr": 2.39,
-      "flow5": -94,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "4915",
-      "name": "致伸",
-      "mkt": "T",
-      "industry": "電子零組件業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "低基期"
-      ],
-      "c": 43.2,
-      "ret1": 0.6,
-      "ret5": 3.6,
-      "vr": 2.38,
-      "flow5": -2037,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "1319",
-      "name": "東陽",
-      "mkt": "T",
-      "industry": "汽車工業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [],
-      "c": 73.4,
-      "ret1": 1.5,
-      "ret5": 7.2,
-      "vr": 2.33,
-      "flow5": 1689,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "3260",
-      "name": "3260",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "追高區"
-      ],
-      "c": 318,
-      "ret1": 1.6,
-      "ret5": 24,
-      "vr": 2.3,
-      "flow5": 12019,
-      "themes": [
-        "memory"
-      ],
-      "attributedThemes": [
-        "memory"
-      ]
-    },
-    {
-      "code": "2376",
-      "name": "技嘉",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [
-        "低基期"
-      ],
-      "c": 238,
-      "ret1": -0.4,
-      "ret5": 5.3,
-      "vr": 2.29,
-      "flow5": 6332,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "1215",
-      "name": "卜蜂",
-      "mkt": "T",
-      "industry": "食品工業",
-      "signals": [
-        "vol_surge_quiet",
-        "flow_streak_buy"
-      ],
-      "kind": "confirm",
-      "score": 1.7,
-      "tags": [],
-      "c": 105,
-      "ret1": 1,
-      "ret5": 1.9,
-      "vr": 2.03,
-      "flow5": 615,
-      "themes": [
-        "food"
-      ],
-      "attributedThemes": [
-        "food"
-      ]
-    },
-    {
-      "code": "3594",
-      "name": "3594",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [
-        "追高區"
-      ],
-      "c": 50.8,
-      "ret1": 3,
-      "ret5": 21.2,
-      "vr": 8.47,
-      "flow5": 658,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "5508",
-      "name": "5508",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [],
-      "c": 49,
-      "ret1": 6.4,
-      "ret5": 3.6,
-      "vr": 8.21,
-      "flow5": -191,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "7777",
-      "name": "7777",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [
-        "追高區"
-      ],
-      "c": 30.75,
-      "ret1": 8.3,
-      "ret5": 25,
-      "vr": 5.01,
-      "flow5": -106,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "2233",
-      "name": "宇隆",
-      "mkt": "T",
-      "industry": "汽車工業",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [
-        "追高區"
-      ],
-      "c": 114,
-      "ret1": 8.1,
-      "ret5": 24.3,
-      "vr": 4.79,
-      "flow5": -193,
-      "themes": [
-        "robotics"
-      ],
-      "attributedThemes": [
-        "robotics"
-      ]
-    },
-    {
-      "code": "2015",
-      "name": "豐興",
+      "code": "2006",
+      "name": "東和鋼鐵",
       "mkt": "T",
       "industry": "鋼鐵工業",
       "signals": [
+        "vol_surge_quiet",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [],
+      "c": 87.9,
+      "ret1": 0.9,
+      "ret5": 1,
+      "vr": 2.03,
+      "flow5": 2480,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "mkt": "T",
+      "industry": "半導體業",
+      "signals": [
+        "vol_surge",
+        "limit_up",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.7,
+      "tags": [],
+      "c": 773,
+      "ret1": 10,
+      "ret5": 17.7,
+      "vr": 2.03,
+      "flow5": -1740,
+      "themes": [
+        "network-audio-ic"
+      ],
+      "attributedThemes": [
+        "network-audio-ic"
+      ]
+    },
+    {
+      "code": "2419",
+      "name": "仲琦",
+      "mkt": "T",
+      "industry": "通信網路業",
+      "signals": [
+        "low_base_breakout",
+        "vol_surge"
+      ],
+      "kind": "confirm",
+      "score": 1.6,
+      "tags": [],
+      "c": 24.45,
+      "ret1": 7.5,
+      "ret5": 12.7,
+      "vr": 5.7,
+      "flow5": -164,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "7792",
+      "name": "安葆",
+      "mkt": "O",
+      "industry": "其他電子業",
+      "signals": [
         "low_base_breakout",
         "vol_surge"
       ],
@@ -1264,57 +935,17 @@
       "tags": [
         "低基期"
       ],
-      "c": 60.6,
-      "ret1": 3.1,
-      "ret5": -1.1,
-      "vr": 4.46,
-      "flow5": -1529,
+      "c": 236.5,
+      "ret1": 4.4,
+      "ret5": 16.5,
+      "vr": 5.53,
+      "flow5": -337,
       "themes": [],
       "attributedThemes": []
     },
     {
-      "code": "6414",
-      "name": "樺漢",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
-      "signals": [
-        "low_base_breakout",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [],
-      "c": 341.5,
-      "ret1": 8.6,
-      "ret5": 15,
-      "vr": 4.38,
-      "flow5": 568,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "5474",
-      "name": "5474",
-      "mkt": "O",
-      "industry": "未分類",
-      "signals": [
-        "flow_turn_buy",
-        "vol_surge"
-      ],
-      "kind": "confirm",
-      "score": 1.6,
-      "tags": [],
-      "c": 146,
-      "ret1": 6.6,
-      "ret5": 11.9,
-      "vr": 4.16,
-      "flow5": 111,
-      "themes": [],
-      "attributedThemes": []
-    },
-    {
-      "code": "2208",
-      "name": "台船",
+      "code": "2605",
+      "name": "新興",
       "mkt": "T",
       "industry": "航運業",
       "signals": [
@@ -1323,20 +954,26 @@
       ],
       "kind": "confirm",
       "score": 1.6,
-      "tags": [],
-      "c": 16.75,
-      "ret1": 6,
-      "ret5": 8.1,
-      "vr": 4.14,
-      "flow5": -1402,
-      "themes": [],
-      "attributedThemes": []
+      "tags": [
+        "追高區"
+      ],
+      "c": 32.35,
+      "ret1": 8.6,
+      "ret5": 5.5,
+      "vr": 2.78,
+      "flow5": -461,
+      "themes": [
+        "dry-bulk"
+      ],
+      "attributedThemes": [
+        "dry-bulk"
+      ]
     },
     {
-      "code": "1402",
-      "name": "遠東新",
-      "mkt": "T",
-      "industry": "紡織纖維",
+      "code": "8040",
+      "name": "九暘",
+      "mkt": "O",
+      "industry": "半導體業",
       "signals": [
         "low_base_breakout",
         "vol_surge"
@@ -1346,37 +983,392 @@
       "tags": [
         "低基期"
       ],
-      "c": 26.05,
-      "ret1": 3.4,
-      "ret5": 3.4,
-      "vr": 3.8,
-      "flow5": -667,
+      "c": 67,
+      "ret1": 8.8,
+      "ret5": 14.1,
+      "vr": 2.64,
+      "flow5": 177,
       "themes": [
-        "textile"
+        "network-audio-ic"
       ],
       "attributedThemes": [
-        "textile"
+        "network-audio-ic"
       ]
     },
     {
-      "code": "1519",
-      "name": "華城",
-      "mkt": "T",
-      "industry": "電機機械",
+      "code": "4953",
+      "name": "緯致",
+      "mkt": "O",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "vol_surge"
       ],
       "kind": "confirm",
       "score": 1.6,
-      "tags": [
-        "追高區"
+      "tags": [],
+      "c": 119,
+      "ret1": 3,
+      "ret5": 3.5,
+      "vr": 2.12,
+      "flow5": 311,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "mkt": "T",
+      "industry": "電子零組件業",
+      "signals": [
+        "flow_turn_buy",
+        "limit_up"
       ],
-      "c": 617,
-      "ret1": 5.7,
-      "ret5": 27.7,
-      "vr": 3.79,
-      "flow5": 1128,
+      "kind": "confirm",
+      "score": 1.6,
+      "tags": [],
+      "c": 133,
+      "ret1": 9.9,
+      "ret5": 8.1,
+      "vr": 0.66,
+      "flow5": 1637,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "6530",
+      "name": "創威",
+      "mkt": "O",
+      "industry": "通信網路業",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 66.4,
+      "ret1": 6.6,
+      "ret5": 14.9,
+      "vr": 1.94,
+      "flow5": 184,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2393",
+      "name": "億光",
+      "mkt": "T",
+      "industry": "光電業",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 60.1,
+      "ret1": 3.1,
+      "ret5": -0.7,
+      "vr": 1.69,
+      "flow5": -380,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3010",
+      "name": "華立",
+      "mkt": "T",
+      "industry": "電子通路業",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 112.5,
+      "ret1": 3.2,
+      "ret5": 7.1,
+      "vr": 1.66,
+      "flow5": -419,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "6189",
+      "name": "豐藝",
+      "mkt": "T",
+      "industry": "電子通路業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 38.65,
+      "ret1": -0.1,
+      "ret5": 0.9,
+      "vr": 1.59,
+      "flow5": 477,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3675",
+      "name": "德微",
+      "mkt": "O",
+      "industry": "半導體業",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 206,
+      "ret1": 7.9,
+      "ret5": 12.3,
+      "vr": 1.58,
+      "flow5": 16,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "3162",
+      "name": "精確",
+      "mkt": "O",
+      "industry": "電機機械",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 56,
+      "ret1": 6.1,
+      "ret5": 1.4,
+      "vr": 1.51,
+      "flow5": 1126,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "8261",
+      "name": "富鼎",
+      "mkt": "T",
+      "industry": "半導體業",
+      "signals": [
+        "low_base_breakout",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 105,
+      "ret1": 7.9,
+      "ret5": 13.1,
+      "vr": 1.5,
+      "flow5": 980,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "9914",
+      "name": "美利達",
+      "mkt": "T",
+      "industry": "運動休閒",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 64.5,
+      "ret1": -0.8,
+      "ret5": 10.3,
+      "vr": 1.41,
+      "flow5": 604,
+      "themes": [
+        "bicycle"
+      ],
+      "attributedThemes": [
+        "bicycle"
+      ]
+    },
+    {
+      "code": "3032",
+      "name": "偉訓",
+      "mkt": "T",
+      "industry": "電子零組件業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 59,
+      "ret1": 6.5,
+      "ret5": 9.9,
+      "vr": 1.38,
+      "flow5": 168,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2606",
+      "name": "裕民",
+      "mkt": "T",
+      "industry": "航運業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 67.9,
+      "ret1": 3.8,
+      "ret5": 1.6,
+      "vr": 1.1,
+      "flow5": -76,
+      "themes": [
+        "dry-bulk"
+      ],
+      "attributedThemes": [
+        "dry-bulk"
+      ]
+    },
+    {
+      "code": "8464",
+      "name": "億豐",
+      "mkt": "T",
+      "industry": "居家生活",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 360.5,
+      "ret1": 3,
+      "ret5": 5.4,
+      "vr": 1.03,
+      "flow5": -107,
+      "themes": [],
+      "attributedThemes": []
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "mkt": "T",
+      "industry": "金融保險業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [],
+      "c": 60.1,
+      "ret1": 2.9,
+      "ret5": 3.6,
+      "vr": 1,
+      "flow5": 14090,
+      "themes": [
+        "life-insurance"
+      ],
+      "attributedThemes": [
+        "life-insurance"
+      ]
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "mkt": "T",
+      "industry": "半導體業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "千元股",
+        "低基期"
+      ],
+      "c": 3830,
+      "ret1": 5.5,
+      "ret5": 11,
+      "vr": 0.87,
+      "flow5": 4780,
+      "themes": [
+        "asic-design-service",
+        "network-audio-ic"
+      ],
+      "attributedThemes": [
+        "asic-design-service",
+        "network-audio-ic"
+      ]
+    },
+    {
+      "code": "6202",
+      "name": "盛群",
+      "mkt": "T",
+      "industry": "半導體業",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 42.85,
+      "ret1": 3.3,
+      "ret5": 7.1,
+      "vr": 0.87,
+      "flow5": 260,
+      "themes": [
+        "mcu"
+      ],
+      "attributedThemes": [
+        "mcu"
+      ]
+    },
+    {
+      "code": "1513",
+      "name": "中興電",
+      "mkt": "T",
+      "industry": "電機機械",
+      "signals": [
+        "flow_turn_buy",
+        "flow_streak_buy"
+      ],
+      "kind": "confirm",
+      "score": 1.5,
+      "tags": [
+        "低基期"
+      ],
+      "c": 140,
+      "ret1": 1.1,
+      "ret5": 4.5,
+      "vr": 0.82,
+      "flow5": 1436,
       "themes": [
         "heavy-electric"
       ],
@@ -1385,259 +1377,83 @@
       ]
     },
     {
-      "code": "3416",
-      "name": "融程電",
-      "mkt": "T",
-      "industry": "電腦及週邊設備業",
+      "code": "4541",
+      "name": "晟田",
+      "mkt": "O",
+      "industry": "其他",
       "signals": [
-        "low_base_breakout",
-        "vol_surge"
+        "flow_turn_buy",
+        "flow_streak_buy"
       ],
       "kind": "confirm",
-      "score": 1.6,
+      "score": 1.5,
       "tags": [],
-      "c": 149.5,
-      "ret1": 7.2,
-      "ret5": 8.3,
-      "vr": 3.52,
-      "flow5": 96,
+      "c": 54.7,
+      "ret1": 1.5,
+      "ret5": 11.1,
+      "vr": 0.81,
+      "flow5": 135,
       "themes": [],
       "attributedThemes": []
     }
   ],
   "groups": [
     {
-      "id": "g-20261218-1",
-      "key": "corr:6535",
+      "id": "g-20261221-1",
+      "key": "corr:1402",
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／電腦及週邊設備業／建材營造 等",
+      "label": "未知族群：紡織纖維／金融保險業／建材營造 等",
       "theme": null,
       "members": [
-        "6535",
-        "5403",
-        "5508",
-        "2352",
-        "3416",
-        "2535",
-        "2208",
-        "2850",
-        "2903",
-        "2731"
-      ],
-      "heat": 0.86,
-      "breadth": 0.72,
-      "unknown": true,
-      "industries": [
-        "未分類",
-        "電腦及週邊設備業",
-        "建材營造",
-        "航運業",
-        "金融保險業",
-        "貿易百貨",
-        "觀光餐旅"
-      ],
-      "avgCorr": 0.72,
-      "relatedThemes": [
-        {
-          "theme": "tourism-dining",
-          "members": 1
-        }
-      ],
-      "stage": "spread",
-      "earlyRatio": 0.2
-    },
-    {
-      "id": "g-20261218-2",
-      "key": "corr:2630",
-      "method": [
-        "correlation"
-      ],
-      "label": "未知族群：航運業／未分類／其他",
-      "theme": null,
-      "members": [
-        "2630",
-        "7402",
-        "8033",
-        "2645"
-      ],
-      "heat": 0.86,
-      "breadth": 0.72,
-      "unknown": true,
-      "industries": [
-        "航運業",
-        "未分類",
-        "其他"
-      ],
-      "avgCorr": 0.72,
-      "relatedThemes": [
-        {
-          "theme": "defense",
-          "members": 1
-        }
-      ],
-      "stage": "spread",
-      "earlyRatio": 0.25
-    },
-    {
-      "id": "g-20261218-3",
-      "key": "corr:4577",
-      "method": [
-        "correlation"
-      ],
-      "label": "PCB 設備（共動）",
-      "theme": "pcb-equipment",
-      "members": [
-        "4577",
-        "4562",
-        "4526"
-      ],
-      "heat": 0.82,
-      "breadth": 0.77,
-      "unknown": false,
-      "industries": [
-        "未分類",
-        "電機機械"
-      ],
-      "avgCorr": 0.77,
-      "relatedThemes": [
-        {
-          "theme": "pcb-equipment",
-          "members": 2
-        },
-        {
-          "theme": "machine-tools",
-          "members": 1
-        }
-      ],
-      "stage": "overheat",
-      "earlyRatio": 0
-    },
-    {
-      "id": "g-20261218-4",
-      "key": "corr:7792",
-      "method": [
-        "correlation"
-      ],
-      "label": "未知族群：未分類／光電業／電腦及週邊設備業",
-      "theme": null,
-      "members": [
-        "7792",
-        "3563",
-        "2465"
-      ],
-      "heat": 0.79,
-      "breadth": 0.71,
-      "unknown": true,
-      "industries": [
-        "未分類",
-        "光電業",
-        "電腦及週邊設備業"
-      ],
-      "avgCorr": 0.71,
-      "relatedThemes": [
-        {
-          "theme": "test-inspection-equipment",
-          "members": 1
-        },
-        {
-          "theme": "pcb-equipment",
-          "members": 1
-        }
-      ],
-      "stage": "spread",
-      "earlyRatio": 0.33
-    },
-    {
-      "id": "g-20261218-5",
-      "key": "corr:2464",
-      "method": [
-        "correlation"
-      ],
-      "label": "機器人／自動化（共動）",
-      "theme": "robotics",
-      "members": [
-        "2464",
-        "4540",
-        "1597",
-        "6907",
-        "6215",
-        "3580",
-        "8043",
-        "6609"
-      ],
-      "heat": 0.78,
-      "breadth": 0.71,
-      "unknown": false,
-      "industries": [
-        "其他電子業",
-        "電機機械",
-        "未分類"
-      ],
-      "avgCorr": 0.71,
-      "relatedThemes": [
-        {
-          "theme": "robotics",
-          "members": 4
-        },
-        {
-          "theme": "semi-equip-parts",
-          "members": 1
-        },
-        {
-          "theme": "mcu",
-          "members": 1
-        },
-        {
-          "theme": "machine-tools",
-          "members": 1
-        }
-      ],
-      "stage": "overheat",
-      "earlyRatio": 0
-    },
-    {
-      "id": "g-20261218-6",
-      "key": "corr:2851",
-      "method": [
-        "correlation"
-      ],
-      "label": "未知族群：金融保險業／食品工業／建材營造 等",
-      "theme": null,
-      "members": [
-        "2851",
-        "1229",
-        "5534",
-        "5515",
-        "6186",
-        "2105",
-        "2845",
-        "3703",
         "1402",
-        "2501",
-        "2542",
-        "2540",
+        "2845",
+        "2548",
         "2015",
-        "5871",
-        "6177",
+        "9939",
+        "2617",
+        "5515",
+        "6192",
+        "2105",
+        "6189",
+        "2031",
+        "6670",
         "1232",
-        "6596"
+        "3416",
+        "6177",
+        "2851",
+        "2006",
+        "3169",
+        "6947",
+        "1723",
+        "2606",
+        "2849",
+        "2211",
+        "5608",
+        "9914"
       ],
-      "heat": 0.7,
-      "breadth": 0.78,
+      "heat": 0.86,
+      "breadth": 0.66,
       "unknown": true,
       "industries": [
-        "金融保險業",
-        "食品工業",
-        "建材營造",
-        "未分類",
-        "橡膠工業",
         "紡織纖維",
+        "金融保險業",
+        "建材營造",
         "鋼鐵工業",
-        "其他"
+        "其他",
+        "航運業",
+        "其他電子業",
+        "橡膠工業",
+        "電子通路業",
+        "運動休閒",
+        "食品工業",
+        "電腦及週邊設備業",
+        "半導體業",
+        "綠能環保",
+        "化學工業"
       ],
-      "avgCorr": 0.78,
+      "avgCorr": 0.66,
       "relatedThemes": [
         {
           "theme": "textile",
@@ -1646,64 +1462,219 @@
         {
           "theme": "construction",
           "members": 1
+        },
+        {
+          "theme": "dry-bulk",
+          "members": 1
+        },
+        {
+          "theme": "bicycle",
+          "members": 1
         }
       ],
-      "stage": "ignite",
-      "earlyRatio": 0.71
+      "stage": "spread",
+      "earlyRatio": 0.32
     },
     {
-      "id": "g-20261218-7",
-      "key": "corr:4561",
+      "id": "g-20261221-2",
+      "key": "corr:3645",
       "method": [
         "correlation"
       ],
-      "label": "機器人／自動化（共動）",
-      "theme": "robotics",
+      "label": "未知族群：電子零組件業／通信網路業／半導體業",
+      "theme": null,
       "members": [
-        "4561",
-        "8374",
-        "2365",
-        "5392",
-        "2233",
-        "7848"
+        "3645",
+        "3694",
+        "3675",
+        "8261",
+        "8040",
+        "2363",
+        "4968",
+        "3380",
+        "3152"
       ],
-      "heat": 0.7,
-      "breadth": 0.69,
-      "unknown": false,
+      "heat": 0.86,
+      "breadth": 0.63,
+      "unknown": true,
       "industries": [
-        "未分類",
-        "電機機械",
-        "電腦及週邊設備業",
-        "汽車工業"
+        "電子零組件業",
+        "通信網路業",
+        "半導體業"
       ],
-      "avgCorr": 0.69,
+      "avgCorr": 0.63,
       "relatedThemes": [
         {
-          "theme": "robotics",
-          "members": 3
+          "theme": "flex-pcb",
+          "members": 1
+        },
+        {
+          "theme": "network-audio-ic",
+          "members": 1
         }
       ],
-      "stage": "overheat",
+      "stage": "spread",
       "earlyRatio": 0
     },
     {
-      "id": "g-20261218-8",
-      "key": "theme:ai-server-odm",
+      "id": "g-20261221-3",
+      "key": "corr:3592",
+      "method": [
+        "correlation"
+      ],
+      "label": "未知族群：半導體業／金融保險業／電腦及週邊設備業 等",
+      "theme": null,
+      "members": [
+        "3592",
+        "6962",
+        "2891",
+        "3005",
+        "5388",
+        "2395",
+        "2605",
+        "3596"
+      ],
+      "heat": 0.85,
+      "breadth": 0.64,
+      "unknown": true,
+      "industries": [
+        "半導體業",
+        "金融保險業",
+        "電腦及週邊設備業",
+        "通信網路業",
+        "航運業"
+      ],
+      "avgCorr": 0.64,
+      "relatedThemes": [
+        {
+          "theme": "banks",
+          "members": 1
+        },
+        {
+          "theme": "dry-bulk",
+          "members": 1
+        }
+      ],
+      "stage": "overheat",
+      "earlyRatio": 0.13
+    },
+    {
+      "id": "g-20261221-4",
+      "key": "theme:bicycle",
       "method": [
         "kb_theme"
       ],
-      "label": "AI 伺服器組裝",
-      "theme": "ai-server-odm",
+      "label": "自行車",
+      "theme": "bicycle",
       "members": [
-        "2382",
-        "3231",
-        "6669",
-        "3706"
+        "9921",
+        "9914"
       ],
-      "heat": 0.68,
-      "breadth": 0.67,
+      "heat": 0.8,
+      "breadth": 1,
       "stage": "spread",
-      "earlyRatio": 0.25
+      "earlyRatio": 0.5
+    },
+    {
+      "id": "g-20261221-5",
+      "key": "corr:4915",
+      "method": [
+        "correlation"
+      ],
+      "label": "未知族群：電子零組件業／紡織纖維／半導體業",
+      "theme": null,
+      "members": [
+        "4915",
+        "1476",
+        "2379"
+      ],
+      "heat": 0.78,
+      "breadth": 0.66,
+      "unknown": true,
+      "industries": [
+        "電子零組件業",
+        "紡織纖維",
+        "半導體業"
+      ],
+      "avgCorr": 0.66,
+      "relatedThemes": [
+        {
+          "theme": "textile",
+          "members": 1
+        },
+        {
+          "theme": "network-audio-ic",
+          "members": 1
+        }
+      ],
+      "stage": "spread",
+      "earlyRatio": 0
+    },
+    {
+      "id": "g-20261221-6",
+      "key": "theme:textile",
+      "method": [
+        "kb_theme"
+      ],
+      "label": "紡織成衣",
+      "theme": "textile",
+      "members": [
+        "1476",
+        "1402"
+      ],
+      "heat": 0.71,
+      "breadth": 0.6,
+      "stage": "spread",
+      "earlyRatio": 0
+    },
+    {
+      "id": "g-20261221-7",
+      "key": "theme:network-audio-ic",
+      "method": [
+        "kb_theme"
+      ],
+      "label": "網通與消費 IC",
+      "theme": "network-audio-ic",
+      "members": [
+        "2379",
+        "8040",
+        "2454"
+      ],
+      "heat": 0.67,
+      "breadth": 0.63,
+      "stage": "spread",
+      "earlyRatio": 0
+    },
+    {
+      "id": "g-20261221-8",
+      "key": "corr:6530",
+      "method": [
+        "correlation"
+      ],
+      "label": "未知族群：通信網路業／半導體業／其他電子業",
+      "theme": null,
+      "members": [
+        "6530",
+        "6182",
+        "7792"
+      ],
+      "heat": 0.66,
+      "breadth": 0.64,
+      "unknown": true,
+      "industries": [
+        "通信網路業",
+        "半導體業",
+        "其他電子業"
+      ],
+      "avgCorr": 0.64,
+      "relatedThemes": [
+        {
+          "theme": "silicon-wafer",
+          "members": 1
+        }
+      ],
+      "stage": "spread",
+      "earlyRatio": 0
     }
   ],
   "themeStatus": [
@@ -1711,62 +1682,62 @@
       "theme": "glass-substrate",
       "name": "玻璃基板／TGV",
       "members": 6,
-      "anomalies": [
-        "2467"
-      ],
+      "anomalies": [],
       "attributed": [],
-      "unattributed": [
-        {
-          "code": "2467",
-          "reason": "shared_no_peer",
-          "alsoIn": [
-            "adv-pkg-equipment",
-            "pcb-equipment"
-          ]
-        }
-      ],
+      "unattributed": [],
       "weighted": 0,
       "totalWeight": 2.7,
       "coreHit": false,
       "gate": null,
-      "roles": {
-        "2467": "indirect"
-      },
-      "signaled": [],
-      "ret1": -2.9,
-      "ret5": -0.1,
-      "ret20": 8.6,
+      "roles": {},
+      "signaled": [
+        {
+          "code": "3481",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "3673",
+          "signals": [
+            "low_base_breakout"
+          ]
+        }
+      ],
+      "ret1": 2.7,
+      "ret5": 7.3,
+      "ret20": 8,
       "stage": "latent"
     },
     {
       "theme": "optical-cpo",
       "name": "光通訊／CPO",
       "members": 6,
-      "anomalies": [
-        "4979"
-      ],
-      "attributed": [
-        "4979"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 5.3,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "4979": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
-          "code": "3081",
+          "code": "4979",
           "signals": [
-            "vol_surge"
+            "limit_up"
+          ]
+        },
+        {
+          "code": "3163",
+          "signals": [
+            "limit_up"
           ]
         }
       ],
-      "ret1": -2.1,
-      "ret5": -2.5,
-      "ret20": 3.8,
+      "ret1": 6.8,
+      "ret5": 10.4,
+      "ret20": 12.8,
       "stage": "latent"
     },
     {
@@ -1782,9 +1753,9 @@
       "gate": null,
       "roles": {},
       "signaled": [],
-      "ret1": -5.9,
-      "ret5": -2.6,
-      "ret20": -4.8,
+      "ret1": 3.5,
+      "ret5": 3.8,
+      "ret20": -4.5,
       "stage": "latent"
     },
     {
@@ -1799,36 +1770,41 @@
       "coreHit": false,
       "gate": null,
       "roles": {},
-      "signaled": [
-        {
-          "code": "6213",
-          "signals": [
-            "vol_surge"
-          ]
-        }
-      ],
-      "ret1": -7.2,
-      "ret5": -0.4,
-      "ret20": 11.9,
+      "signaled": [],
+      "ret1": -0.5,
+      "ret5": 3.9,
+      "ret20": 2,
       "stage": "latent"
     },
     {
       "theme": "silicon-wafer",
       "name": "矽晶圓",
       "members": 9,
-      "anomalies": [],
-      "attributed": [],
+      "anomalies": [
+        "6182"
+      ],
+      "attributed": [
+        "6182"
+      ],
       "unattributed": [],
-      "weighted": 0,
+      "weighted": 1,
       "totalWeight": 6.5,
-      "coreHit": false,
-      "gate": null,
-      "roles": {},
+      "coreHit": true,
+      "gate": "too_few",
+      "roles": {
+        "6182": "direct"
+      },
       "signaled": [
         {
-          "code": "6182",
+          "code": "6488",
           "signals": [
-            "flow_streak_buy"
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "5483",
+          "signals": [
+            "flow_turn_buy"
           ]
         },
         {
@@ -1836,36 +1812,54 @@
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "5434",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": -1.1,
-      "ret5": 2.2,
-      "ret20": 8.2,
+      "ret1": 4.2,
+      "ret5": 10.1,
+      "ret20": 10.2,
       "stage": "latent"
     },
     {
       "theme": "memory",
       "name": "記憶體",
       "members": 8,
-      "anomalies": [
-        "3260"
-      ],
-      "attributed": [
-        "3260"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 7.5,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "3260": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
+        {
+          "code": "2408",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "2337",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
         {
           "code": "3006",
           "signals": [
-            "flow_turn_buy"
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "3260",
+          "signals": [
+            "flow_streak_buy"
           ]
         },
         {
@@ -1873,11 +1867,17 @@
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "6531",
+          "signals": [
+            "trust_first_buy"
+          ]
         }
       ],
-      "ret1": -4.6,
-      "ret5": 2.8,
-      "ret20": 11.9,
+      "ret1": 2.5,
+      "ret5": 10.2,
+      "ret20": 6.7,
       "stage": "latent"
     },
     {
@@ -1894,56 +1894,91 @@
       "roles": {},
       "signaled": [
         {
+          "code": "2327",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
           "code": "2478",
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "3357",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "2472",
+          "signals": [
+            "flow_turn_buy"
+          ]
         }
       ],
-      "ret1": -2.4,
-      "ret5": 4.7,
-      "ret20": 17,
+      "ret1": 1.8,
+      "ret5": 9.9,
+      "ret20": 13.6,
       "stage": "latent"
     },
     {
       "theme": "ai-server-odm",
       "name": "AI 伺服器組裝",
       "members": 6,
-      "anomalies": [
-        "2382",
-        "3231",
-        "6669",
-        "3706"
-      ],
-      "attributed": [
-        "2382",
-        "3231",
-        "6669",
-        "3706"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 4,
+      "weighted": 0,
       "totalWeight": 6,
-      "coreHit": true,
+      "coreHit": false,
       "gate": null,
-      "roles": {
-        "2382": "indicator",
-        "3231": "direct",
-        "3706": "direct",
-        "6669": "direct"
-      },
+      "roles": {},
       "signaled": [
+        {
+          "code": "2382",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "3231",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "6669",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "2356",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
         {
           "code": "4938",
           "signals": [
             "flow_turn_buy"
           ]
+        },
+        {
+          "code": "3706",
+          "signals": [
+            "vol_surge",
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": 2.5,
-      "ret5": 6.3,
-      "ret20": 11.3,
-      "stage": "spread"
+      "ret1": 3.2,
+      "ret5": 10,
+      "ret20": 13.4,
+      "stage": "latent",
+      "change": "spread→latent"
     },
     {
       "theme": "thermal",
@@ -1965,9 +2000,9 @@
           ]
         }
       ],
-      "ret1": -0.6,
-      "ret5": 8.9,
-      "ret20": 20.3,
+      "ret1": 0.3,
+      "ret5": 7.4,
+      "ret20": 17.8,
       "stage": "latent"
     },
     {
@@ -1984,6 +2019,12 @@
       "roles": {},
       "signaled": [
         {
+          "code": "2404",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
           "code": "6139",
           "signals": [
             "flow_streak_buy"
@@ -1996,40 +2037,40 @@
           ]
         }
       ],
-      "ret1": 0.5,
-      "ret5": 1.9,
-      "ret20": 11.6,
+      "ret1": 3.6,
+      "ret5": 10.9,
+      "ret20": 10.3,
       "stage": "latent"
     },
     {
       "theme": "osat",
       "name": "封測",
       "members": 5,
-      "anomalies": [
-        "2449"
-      ],
-      "attributed": [
-        "2449"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 5,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "2449": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
-          "code": "6147",
+          "code": "2449",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "6239",
           "signals": [
             "flow_streak_buy"
           ]
         }
       ],
-      "ret1": -1.4,
-      "ret5": 3.9,
-      "ret20": 9.9,
+      "ret1": 3.4,
+      "ret5": 8.4,
+      "ret20": 8.6,
       "stage": "latent"
     },
     {
@@ -2037,10 +2078,10 @@
       "name": "重電",
       "members": 4,
       "anomalies": [
-        "1519"
+        "1513"
       ],
       "attributed": [
-        "1519"
+        "1513"
       ],
       "unattributed": [],
       "weighted": 1,
@@ -2048,25 +2089,31 @@
       "coreHit": true,
       "gate": "too_few",
       "roles": {
-        "1519": "indicator"
+        "1513": "direct"
       },
       "signaled": [
-        {
-          "code": "1513",
-          "signals": [
-            "flow_turn_buy"
-          ]
-        },
         {
           "code": "1503",
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "1504",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "1519",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": 2.3,
-      "ret5": 10.2,
-      "ret20": 20.5,
+      "ret1": 1.8,
+      "ret5": 12.1,
+      "ret20": 19.7,
       "stage": "latent"
     },
     {
@@ -2089,9 +2136,9 @@
           ]
         }
       ],
-      "ret1": 0.1,
-      "ret5": 2.9,
-      "ret20": 5.8,
+      "ret1": 1.7,
+      "ret5": 6.2,
+      "ret20": 3.8,
       "stage": "latent"
     },
     {
@@ -2106,38 +2153,56 @@
       "coreHit": false,
       "gate": null,
       "roles": {},
-      "signaled": [],
-      "ret1": 1.3,
-      "ret5": 1.7,
-      "ret20": 4,
+      "signaled": [
+        {
+          "code": "2002",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "2014",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        }
+      ],
+      "ret1": 0.3,
+      "ret5": 2.8,
+      "ret20": 3.1,
       "stage": "latent"
     },
     {
       "theme": "petrochem",
       "name": "塑化",
       "members": 4,
-      "anomalies": [
-        "1301",
-        "6505"
-      ],
-      "attributed": [
-        "1301",
-        "6505"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 2,
+      "weighted": 0,
       "totalWeight": 3.5,
-      "coreHit": true,
+      "coreHit": false,
       "gate": null,
-      "roles": {
-        "1301": "indicator",
-        "6505": "direct"
-      },
-      "signaled": [],
-      "ret1": -2.8,
-      "ret5": -3.7,
-      "ret20": -2.8,
-      "stage": "ignite"
+      "roles": {},
+      "signaled": [
+        {
+          "code": "1301",
+          "signals": [
+            "low_base_breakout"
+          ]
+        },
+        {
+          "code": "1326",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        }
+      ],
+      "ret1": 3.1,
+      "ret5": 3.7,
+      "ret20": -3.1,
+      "stage": "latent",
+      "change": "ignite→latent"
     },
     {
       "theme": "container-shipping",
@@ -2157,11 +2222,17 @@
           "signals": [
             "flow_turn_buy"
           ]
+        },
+        {
+          "code": "2609",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": -0.4,
-      "ret5": 2,
-      "ret20": 7.5,
+      "ret1": 4.2,
+      "ret5": 4.7,
+      "ret20": 10.2,
       "stage": "latent"
     },
     {
@@ -2170,28 +2241,32 @@
       "members": 3,
       "anomalies": [
         "2606",
-        "2637",
         "2605"
       ],
       "attributed": [
         "2606",
-        "2637",
         "2605"
       ],
       "unattributed": [],
-      "weighted": 3,
+      "weighted": 2,
       "totalWeight": 3,
       "coreHit": true,
       "gate": null,
       "roles": {
         "2605": "direct",
-        "2606": "indicator",
-        "2637": "direct"
+        "2606": "indicator"
       },
-      "signaled": [],
-      "ret1": -0.9,
-      "ret5": -2.2,
-      "ret20": 4.4,
+      "signaled": [
+        {
+          "code": "2637",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        }
+      ],
+      "ret1": 4.5,
+      "ret5": 2.6,
+      "ret20": 6.9,
       "stage": "spread"
     },
     {
@@ -2220,32 +2295,33 @@
           ]
         }
       ],
-      "ret1": -1.5,
-      "ret5": 2.9,
-      "ret20": -1.5,
+      "ret1": 3.2,
+      "ret5": 0.9,
+      "ret20": 2.4,
       "stage": "latent"
     },
     {
       "theme": "tourism-dining",
       "name": "觀光餐旅",
       "members": 4,
-      "anomalies": [
-        "2731"
-      ],
-      "attributed": [
-        "2731"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 4,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "2731": "direct"
-      },
-      "signaled": [],
-      "ret1": 1.1,
-      "ret5": 0.4,
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
+      "signaled": [
+        {
+          "code": "2731",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        }
+      ],
+      "ret1": 0.5,
+      "ret5": 1.2,
       "ret20": 1.4,
       "stage": "latent"
     },
@@ -2254,10 +2330,10 @@
       "name": "營建資產",
       "members": 4,
       "anomalies": [
-        "2542"
+        "2548"
       ],
       "attributed": [
-        "2542"
+        "2548"
       ],
       "unattributed": [],
       "weighted": 1,
@@ -2265,31 +2341,19 @@
       "coreHit": true,
       "gate": "too_few",
       "roles": {
-        "2542": "indicator"
+        "2548": "direct"
       },
       "signaled": [
         {
           "code": "5522",
           "signals": [
-            "vol_surge"
-          ]
-        },
-        {
-          "code": "2545",
-          "signals": [
-            "low_base_breakout"
-          ]
-        },
-        {
-          "code": "2548",
-          "signals": [
-            "vol_surge"
+            "flow_turn_buy"
           ]
         }
       ],
-      "ret1": 4.5,
-      "ret5": 4.1,
-      "ret20": 8.1,
+      "ret1": -0.2,
+      "ret5": 4.3,
+      "ret20": 7.9,
       "stage": "latent"
     },
     {
@@ -2305,23 +2369,29 @@
       "gate": null,
       "roles": {},
       "signaled": [],
-      "ret1": 1.4,
-      "ret5": 2,
-      "ret20": 0.8,
+      "ret1": 0.7,
+      "ret5": 2.9,
+      "ret20": 1.7,
       "stage": "latent"
     },
     {
       "theme": "life-insurance",
       "name": "壽險金控",
       "members": 4,
-      "anomalies": [],
-      "attributed": [],
+      "anomalies": [
+        "2885"
+      ],
+      "attributed": [
+        "2885"
+      ],
       "unattributed": [],
-      "weighted": 0,
+      "weighted": 0.5,
       "totalWeight": 3.5,
       "coreHit": false,
-      "gate": null,
-      "roles": {},
+      "gate": "too_few",
+      "roles": {
+        "2885": "indirect"
+      },
       "signaled": [
         {
           "code": "2882",
@@ -2330,42 +2400,45 @@
           ]
         }
       ],
-      "ret1": 0.8,
-      "ret5": 1.9,
-      "ret20": -4.1,
+      "ret1": 2.3,
+      "ret5": 4.5,
+      "ret20": 0.3,
       "stage": "latent"
     },
     {
       "theme": "banks",
       "name": "銀行",
       "members": 4,
-      "anomalies": [],
-      "attributed": [],
+      "anomalies": [
+        "2891",
+        "2886"
+      ],
+      "attributed": [
+        "2891",
+        "2886"
+      ],
       "unattributed": [],
-      "weighted": 0,
+      "weighted": 2,
       "totalWeight": 4,
-      "coreHit": false,
+      "coreHit": true,
       "gate": null,
-      "roles": {},
+      "roles": {
+        "2886": "direct",
+        "2891": "indicator"
+      },
       "signaled": [
         {
-          "code": "2891",
+          "code": "2892",
           "signals": [
-            "vol_surge",
             "flow_streak_buy"
-          ]
-        },
-        {
-          "code": "2886",
-          "signals": [
-            "vol_surge"
           ]
         }
       ],
-      "ret1": -1.6,
-      "ret5": -4.6,
-      "ret20": -12.2,
-      "stage": "latent"
+      "ret1": 1.2,
+      "ret5": -3,
+      "ret20": -8.6,
+      "stage": "ignite",
+      "change": "latent→ignite"
     },
     {
       "theme": "biotech",
@@ -2380,6 +2453,12 @@
       "gate": null,
       "roles": {},
       "signaled": [
+        {
+          "code": "6446",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
         {
           "code": "4743",
           "signals": [
@@ -2399,29 +2478,23 @@
           ]
         }
       ],
-      "ret1": 0.3,
-      "ret5": 11.8,
-      "ret20": 30.3,
+      "ret1": 2.8,
+      "ret5": 12.8,
+      "ret20": 34.8,
       "stage": "latent"
     },
     {
       "theme": "defense",
       "name": "國防軍工",
       "members": 5,
-      "anomalies": [
-        "8033"
-      ],
-      "attributed": [
-        "8033"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 5,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "8033": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
           "code": "2634",
@@ -2438,13 +2511,13 @@
         {
           "code": "3004",
           "signals": [
-            "flow_turn_buy"
+            "flow_streak_buy"
           ]
         }
       ],
-      "ret1": 1.2,
-      "ret5": 7,
-      "ret20": 3.7,
+      "ret1": 2.8,
+      "ret5": 7.7,
+      "ret20": 5.7,
       "stage": "latent"
     },
     {
@@ -2463,6 +2536,12 @@
         {
           "code": "9958",
           "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6443",
+          "signals": [
             "flow_turn_buy"
           ]
         },
@@ -2473,32 +2552,32 @@
           ]
         }
       ],
-      "ret1": 1.1,
-      "ret5": 5,
-      "ret20": 12.9,
+      "ret1": 1.8,
+      "ret5": 6.7,
+      "ret20": 14.4,
       "stage": "latent"
     },
     {
       "theme": "energy-storage",
       "name": "儲能／電池",
       "members": 4,
-      "anomalies": [
-        "6121"
-      ],
-      "attributed": [
-        "6121"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 0.5,
+      "weighted": 0,
       "totalWeight": 3.5,
       "coreHit": false,
-      "gate": "too_few",
-      "roles": {
-        "6121": "indirect"
-      },
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
           "code": "6781",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6121",
           "signals": [
             "flow_streak_buy"
           ]
@@ -2510,40 +2589,46 @@
           ]
         }
       ],
-      "ret1": -1.7,
-      "ret5": 4.2,
-      "ret20": 6.6,
+      "ret1": 2.4,
+      "ret5": 8.4,
+      "ret20": 7.4,
       "stage": "latent"
     },
     {
       "theme": "food",
       "name": "食品",
       "members": 4,
-      "anomalies": [
-        "1215"
-      ],
-      "attributed": [
-        "1215"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 4,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "1215": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
+        {
+          "code": "1216",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
         {
           "code": "1210",
           "signals": [
             "flow_streak_buy"
           ]
+        },
+        {
+          "code": "1215",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": 1.9,
-      "ret5": 0.6,
-      "ret20": 3.3,
+      "ret1": -0.3,
+      "ret5": 0.4,
+      "ret20": 3.5,
       "stage": "latent"
     },
     {
@@ -2551,31 +2636,35 @@
       "name": "紡織成衣",
       "members": 3,
       "anomalies": [
+        "1476",
         "1402"
       ],
       "attributed": [
+        "1476",
         "1402"
       ],
       "unattributed": [],
-      "weighted": 0.5,
+      "weighted": 1.5,
       "totalWeight": 2.5,
-      "coreHit": false,
-      "gate": "too_few",
+      "coreHit": true,
+      "gate": null,
       "roles": {
-        "1402": "indirect"
+        "1402": "indirect",
+        "1476": "indicator"
       },
       "signaled": [
         {
-          "code": "1476",
+          "code": "1477",
           "signals": [
             "flow_streak_buy"
           ]
         }
       ],
-      "ret1": 0.9,
-      "ret5": 4.9,
-      "ret20": 15.2,
-      "stage": "latent"
+      "ret1": -0.5,
+      "ret5": 4.3,
+      "ret20": 14.3,
+      "stage": "spread",
+      "change": "latent→spread"
     },
     {
       "theme": "bicycle",
@@ -2599,20 +2688,21 @@
         "9921": "indicator"
       },
       "signaled": [],
-      "ret1": 8,
-      "ret5": 15.3,
-      "ret20": 20.1,
-      "stage": "overheat"
+      "ret1": -1.6,
+      "ret5": 13.4,
+      "ret20": 18.3,
+      "stage": "spread",
+      "change": "overheat→spread"
     },
     {
       "theme": "auto-parts",
       "name": "汽車零組件／電動車",
       "members": 4,
       "anomalies": [
-        "1522"
+        "1536"
       ],
       "attributed": [
-        "1522"
+        "1536"
       ],
       "unattributed": [],
       "weighted": 1,
@@ -2620,19 +2710,25 @@
       "coreHit": true,
       "gate": "too_few",
       "roles": {
-        "1522": "direct"
+        "1536": "indicator"
       },
       "signaled": [
         {
-          "code": "1536",
+          "code": "2201",
           "signals": [
-            "vol_surge"
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "1522",
+          "signals": [
+            "flow_streak_buy"
           ]
         }
       ],
-      "ret1": 2.8,
-      "ret5": 6.4,
-      "ret20": 13.5,
+      "ret1": 2.2,
+      "ret5": 9.8,
+      "ret20": 13.1,
       "stage": "latent"
     },
     {
@@ -2655,9 +2751,9 @@
           ]
         }
       ],
-      "ret1": 0.9,
-      "ret5": 0.5,
-      "ret20": 3.7,
+      "ret1": -0.3,
+      "ret5": -1,
+      "ret20": 3,
       "stage": "latent"
     },
     {
@@ -2680,9 +2776,9 @@
           ]
         }
       ],
-      "ret1": -0.6,
-      "ret5": -6.6,
-      "ret20": -6.8,
+      "ret1": 0.4,
+      "ret5": -3.5,
+      "ret20": -5,
       "stage": "latent"
     },
     {
@@ -2692,68 +2788,60 @@
       "anomalies": [
         "2049",
         "4585",
-        "4540",
-        "8374",
+        "4583",
         "1597",
         "2464",
         "4571",
         "6215",
-        "6188",
-        "8234",
         "6166",
         "2233",
-        "2365"
+        "1536"
       ],
       "attributed": [
         "2049",
         "4585",
-        "4540",
-        "8374",
+        "4583",
         "1597",
         "2464",
         "4571",
         "6215",
-        "6188",
-        "8234",
         "6166",
         "2233",
-        "2365"
+        "1536"
       ],
       "unattributed": [],
-      "weighted": 8.1,
+      "weighted": 6.1,
       "totalWeight": 12.5,
       "coreHit": true,
       "gate": null,
       "roles": {
+        "1536": "concept",
         "1597": "indirect",
         "2049": "indicator",
         "2233": "concept",
-        "2365": "concept",
         "2464": "indirect",
-        "4540": "direct",
         "4571": "indirect",
+        "4583": "direct",
         "4585": "direct",
         "6166": "indirect",
-        "6188": "indirect",
-        "6215": "indirect",
-        "8234": "indirect",
-        "8374": "direct"
+        "6215": "indirect"
       },
       "signaled": [
         {
-          "code": "1590",
-          "signals": [
-            "low_base_breakout"
-          ]
-        },
-        {
           "code": "2359",
           "signals": [
-            "limit_up"
+            "vol_surge"
           ]
         },
         {
-          "code": "4583",
+          "code": "4540",
+          "signals": [
+            "vol_surge",
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "8374",
           "signals": [
             "vol_surge"
           ]
@@ -2761,11 +2849,17 @@
         {
           "code": "4576",
           "signals": [
-            "limit_up"
+            "vol_surge"
           ]
         },
         {
-          "code": "1536",
+          "code": "8234",
+          "signals": [
+            "vol_surge"
+          ]
+        },
+        {
+          "code": "2365",
           "signals": [
             "vol_surge"
           ]
@@ -2777,9 +2871,9 @@
           ]
         }
       ],
-      "ret1": 7.8,
-      "ret5": 18.4,
-      "ret20": 48.8,
+      "ret1": 1.7,
+      "ret5": 22.5,
+      "ret20": 45,
       "stage": "overheat"
     },
     {
@@ -2794,17 +2888,10 @@
       "coreHit": false,
       "gate": null,
       "roles": {},
-      "signaled": [
-        {
-          "code": "5475",
-          "signals": [
-            "vol_surge"
-          ]
-        }
-      ],
-      "ret1": -6.3,
-      "ret5": -5.8,
-      "ret20": 5.1,
+      "signaled": [],
+      "ret1": -0.8,
+      "ret5": -0.8,
+      "ret20": -2,
       "stage": "latent"
     },
     {
@@ -2812,18 +2899,21 @@
       "name": "低軌衛星／太空",
       "members": 19,
       "anomalies": [
-        "6285"
+        "6285",
+        "7812"
       ],
       "attributed": [
-        "6285"
+        "6285",
+        "7812"
       ],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 1.3,
       "totalWeight": 11.7,
       "coreHit": true,
-      "gate": "too_few",
+      "gate": null,
       "roles": {
-        "6285": "direct"
+        "6285": "direct",
+        "7812": "concept"
       },
       "signaled": [
         {
@@ -2839,7 +2929,19 @@
           ]
         },
         {
-          "code": "4916",
+          "code": "3105",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "2485",
+          "signals": [
+            "limit_up"
+          ]
+        },
+        {
+          "code": "6443",
           "signals": [
             "flow_turn_buy"
           ]
@@ -2857,10 +2959,11 @@
           ]
         }
       ],
-      "ret1": -1.3,
-      "ret5": 4.3,
-      "ret20": 23.3,
-      "stage": "latent"
+      "ret1": 1.8,
+      "ret5": 8.4,
+      "ret20": 22.4,
+      "stage": "overheat",
+      "change": "latent→overheat"
     },
     {
       "theme": "pcb-board",
@@ -2888,9 +2991,9 @@
           ]
         }
       ],
-      "ret1": -2.3,
-      "ret5": 0.1,
-      "ret20": 11.4,
+      "ret1": -0.6,
+      "ret5": 3.8,
+      "ret20": 4,
       "stage": "latent"
     },
     {
@@ -2919,9 +3022,9 @@
           ]
         }
       ],
-      "ret1": -2.7,
-      "ret5": -0.7,
-      "ret20": -0.7,
+      "ret1": 1.7,
+      "ret5": 5.4,
+      "ret20": -3,
       "stage": "latent"
     },
     {
@@ -2937,9 +3040,9 @@
       "gate": null,
       "roles": {},
       "signaled": [],
-      "ret1": -7,
-      "ret5": -5.9,
-      "ret20": -2.2,
+      "ret1": 0.1,
+      "ret5": 0.5,
+      "ret20": -4.7,
       "stage": "latent"
     },
     {
@@ -2947,28 +3050,37 @@
       "name": "資安／雲端服務",
       "members": 21,
       "anomalies": [
-        "3029",
-        "7714",
-        "7823"
+        "6214",
+        "6752"
       ],
       "attributed": [
-        "3029",
-        "7714",
-        "7823"
+        "6214",
+        "6752"
       ],
       "unattributed": [],
-      "weighted": 2.5,
+      "weighted": 1,
       "totalWeight": 12.7,
-      "coreHit": true,
-      "gate": null,
+      "coreHit": false,
+      "gate": "no_core",
       "roles": {
-        "3029": "indirect",
-        "7714": "direct",
-        "7823": "direct"
+        "6214": "indirect",
+        "6752": "indirect"
       },
       "signaled": [
         {
+          "code": "7765",
+          "signals": [
+            "limit_up"
+          ]
+        },
+        {
           "code": "6690",
+          "signals": [
+            "limit_up"
+          ]
+        },
+        {
+          "code": "3029",
           "signals": [
             "vol_surge"
           ]
@@ -2976,126 +3088,95 @@
         {
           "code": "2480",
           "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
-          "code": "6811",
-          "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
-          "code": "6752",
-          "signals": [
             "vol_surge"
           ]
         },
         {
-          "code": "7767",
+          "code": "7714",
           "signals": [
-            "vol_surge"
+            "limit_up"
+          ]
+        },
+        {
+          "code": "7823",
+          "signals": [
+            "limit_up",
+            "flow_streak_buy"
           ]
         },
         {
           "code": "6697",
           "signals": [
-            "vol_surge"
+            "limit_up"
           ]
         },
         {
           "code": "6614",
           "signals": [
-            "vol_surge"
+            "flow_turn_buy"
           ]
         }
       ],
-      "ret1": -1.8,
-      "ret5": 13,
-      "ret20": 35.7,
-      "stage": "overheat"
+      "ret1": 5.5,
+      "ret5": 12.4,
+      "ret20": 46.5,
+      "stage": "latent",
+      "change": "overheat→latent"
     },
     {
       "theme": "machine-tools",
       "name": "工具機",
       "members": 8,
       "anomalies": [
-        "4526",
-        "6609",
-        "1528"
+        "1530",
+        "7750"
       ],
       "attributed": [
-        "4526",
-        "6609",
-        "1528"
+        "1530",
+        "7750"
       ],
       "unattributed": [],
-      "weighted": 3,
+      "weighted": 1.5,
       "totalWeight": 7.5,
       "coreHit": true,
       "gate": null,
       "roles": {
-        "1528": "direct",
-        "4526": "indicator",
-        "6609": "direct"
+        "1530": "direct",
+        "7750": "indirect"
       },
       "signaled": [
+        {
+          "code": "4526",
+          "signals": [
+            "vol_surge"
+          ]
+        },
         {
           "code": "4510",
           "signals": [
             "vol_surge"
           ]
-        },
-        {
-          "code": "4513",
-          "signals": [
-            "vol_surge",
-            "flow_streak_buy"
-          ]
-        },
-        {
-          "code": "1530",
-          "signals": [
-            "flow_streak_buy"
-          ]
-        },
-        {
-          "code": "7750",
-          "signals": [
-            "vol_surge"
-          ]
         }
       ],
-      "ret1": 6.3,
-      "ret5": 13.5,
-      "ret20": 20.4,
-      "stage": "overheat"
+      "ret1": -3.2,
+      "ret5": 10.6,
+      "ret20": 17,
+      "stage": "spread",
+      "change": "overheat→spread"
     },
     {
       "theme": "adv-pkg-equipment",
       "name": "先進封裝設備",
       "members": 10,
-      "anomalies": [
-        "2467"
-      ],
-      "attributed": [
-        "2467"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 10,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "2467": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
-        {
-          "code": "3131",
-          "signals": [
-            "vol_surge"
-          ]
-        },
         {
           "code": "6937",
           "signals": [
@@ -3103,9 +3184,9 @@
           ]
         }
       ],
-      "ret1": -2.5,
-      "ret5": 0.6,
-      "ret20": 10,
+      "ret1": 1.7,
+      "ret5": 6.2,
+      "ret20": 8.1,
       "stage": "latent"
     },
     {
@@ -3120,10 +3201,41 @@
       "coreHit": false,
       "gate": null,
       "roles": {},
-      "signaled": [],
-      "ret1": -6.5,
-      "ret5": -3.6,
-      "ret20": -2.6,
+      "signaled": [
+        {
+          "code": "6223",
+          "signals": [
+            "vol_surge"
+          ]
+        },
+        {
+          "code": "6515",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6510",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        },
+        {
+          "code": "7856",
+          "signals": [
+            "limit_up"
+          ]
+        },
+        {
+          "code": "7769",
+          "signals": [
+            "flow_turn_buy"
+          ]
+        }
+      ],
+      "ret1": 0.9,
+      "ret5": 1,
+      "ret20": -2,
       "stage": "latent"
     },
     {
@@ -3152,12 +3264,6 @@
           ]
         },
         {
-          "code": "3680",
-          "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
           "code": "6532",
           "signals": [
             "flow_streak_buy"
@@ -3174,104 +3280,75 @@
           "signals": [
             "flow_turn_buy"
           ]
-        },
-        {
-          "code": "3178",
-          "signals": [
-            "flow_streak_buy"
-          ]
         }
       ],
-      "ret1": 1.1,
-      "ret5": 4.6,
-      "ret20": 21,
+      "ret1": 1.4,
+      "ret5": 7.9,
+      "ret20": 16.5,
       "stage": "latent"
     },
     {
       "theme": "test-inspection-equipment",
       "name": "測試與檢測設備",
       "members": 6,
-      "anomalies": [
-        "3563"
-      ],
-      "attributed": [
-        "3563"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 6,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "3563": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
-          "code": "3030",
+          "code": "2360",
           "signals": [
-            "flow_streak_buy"
+            "flow_turn_buy"
           ]
         },
         {
-          "code": "3455",
+          "code": "7769",
           "signals": [
-            "flow_streak_buy"
+            "flow_turn_buy"
           ]
         }
       ],
-      "ret1": -1.3,
-      "ret5": 4.7,
-      "ret20": 9.1,
+      "ret1": 2.3,
+      "ret5": 10.3,
+      "ret20": 8,
       "stage": "latent"
     },
     {
       "theme": "pcb-equipment",
       "name": "PCB 設備",
       "members": 9,
-      "anomalies": [
-        "2467",
-        "4577",
-        "3563",
-        "4526",
-        "1528"
-      ],
-      "attributed": [
-        "2467",
-        "4577",
-        "3563",
-        "4526",
-        "1528"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 4.5,
+      "weighted": 0,
       "totalWeight": 8,
-      "coreHit": true,
+      "coreHit": false,
       "gate": null,
-      "roles": {
-        "1528": "indirect",
-        "2467": "direct",
-        "3563": "direct",
-        "4526": "direct",
-        "4577": "direct"
-      },
+      "roles": {},
       "signaled": [
         {
-          "code": "6438",
+          "code": "4577",
           "signals": [
-            "flow_turn_buy"
+            "vol_surge"
           ]
         },
         {
-          "code": "3455",
+          "code": "4526",
           "signals": [
-            "flow_streak_buy"
+            "vol_surge"
           ]
         }
       ],
-      "ret1": 1.5,
-      "ret5": 7.2,
-      "ret20": 16.7,
-      "stage": "spread"
+      "ret1": -1,
+      "ret5": 9,
+      "ret20": 13.9,
+      "stage": "latent",
+      "change": "spread→latent"
     },
     {
       "theme": "pcb-drill-bit",
@@ -3293,101 +3370,114 @@
           ]
         }
       ],
-      "ret1": -5.8,
-      "ret5": -9.2,
-      "ret20": -12.1,
+      "ret1": 1.1,
+      "ret5": -1.3,
+      "ret20": -10.9,
       "stage": "latent"
     },
     {
       "theme": "asic-design-service",
       "name": "ASIC／設計服務",
       "members": 4,
-      "anomalies": [],
-      "attributed": [],
+      "anomalies": [
+        "2454"
+      ],
+      "attributed": [
+        "2454"
+      ],
       "unattributed": [],
-      "weighted": 0,
+      "weighted": 0.5,
       "totalWeight": 3.5,
       "coreHit": false,
-      "gate": null,
-      "roles": {},
+      "gate": "too_few",
+      "roles": {
+        "2454": "indirect"
+      },
       "signaled": [
         {
-          "code": "3443",
+          "code": "3035",
           "signals": [
             "flow_streak_buy"
           ]
-        },
-        {
-          "code": "2454",
-          "signals": [
-            "flow_turn_buy"
-          ]
         }
       ],
-      "ret1": 0.3,
-      "ret5": 13.4,
-      "ret20": 24.7,
+      "ret1": 3,
+      "ret5": 14.2,
+      "ret20": 22.2,
       "stage": "latent"
     },
     {
       "theme": "silicon-ip",
       "name": "矽智財 IP",
       "members": 5,
-      "anomalies": [
-        "6533"
-      ],
-      "attributed": [
-        "6533"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 4,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "6533": "direct"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
-          "code": "3443",
+          "code": "3529",
+          "signals": [
+            "limit_up"
+          ]
+        },
+        {
+          "code": "3035",
           "signals": [
             "flow_streak_buy"
           ]
         }
       ],
-      "ret1": 2.5,
-      "ret5": 14.3,
-      "ret20": 34.9,
+      "ret1": 3.9,
+      "ret5": 14.6,
+      "ret20": 36.9,
       "stage": "latent"
     },
     {
       "theme": "high-speed-io-ic",
       "name": "高速傳輸／伺服器周邊 IC",
       "members": 6,
-      "anomalies": [
-        "5269"
-      ],
-      "attributed": [
-        "5269"
-      ],
+      "anomalies": [],
+      "attributed": [],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 0,
       "totalWeight": 5.5,
-      "coreHit": true,
-      "gate": "too_few",
-      "roles": {
-        "5269": "indicator"
-      },
+      "coreHit": false,
+      "gate": null,
+      "roles": {},
       "signaled": [
         {
-          "code": "6756",
+          "code": "5269",
           "signals": [
-            "flow_turn_buy"
+            "vol_surge",
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "4966",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6104",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "4919",
+          "signals": [
+            "limit_up"
           ]
         }
       ],
-      "ret1": -0.6,
-      "ret5": 9,
+      "ret1": 3.5,
+      "ret5": 11,
       "ret20": 17,
       "stage": "latent"
     },
@@ -3407,7 +3497,14 @@
         {
           "code": "3034",
           "signals": [
-            "flow_turn_buy"
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "4961",
+          "signals": [
+            "vol_surge",
+            "flow_streak_buy"
           ]
         },
         {
@@ -3415,10 +3512,16 @@
           "signals": [
             "flow_turn_buy"
           ]
+        },
+        {
+          "code": "3014",
+          "signals": [
+            "flow_streak_buy"
+          ]
         }
       ],
-      "ret1": 1,
-      "ret5": 2.3,
+      "ret1": 4.9,
+      "ret5": 5.1,
       "ret20": 6.9,
       "stage": "latent"
     },
@@ -3436,9 +3539,27 @@
       "roles": {},
       "signaled": [
         {
+          "code": "8081",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
           "code": "6138",
           "signals": [
             "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "3588",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6799",
+          "signals": [
+            "flow_turn_buy"
           ]
         },
         {
@@ -3448,8 +3569,8 @@
           ]
         }
       ],
-      "ret1": -0.9,
-      "ret5": 4.9,
+      "ret1": 3.6,
+      "ret5": 9.3,
       "ret20": 8.1,
       "stage": "latent"
     },
@@ -3457,88 +3578,86 @@
       "theme": "network-audio-ic",
       "name": "網通與消費 IC",
       "members": 5,
-      "anomalies": [],
-      "attributed": [],
+      "anomalies": [
+        "2379",
+        "8040",
+        "2454"
+      ],
+      "attributed": [
+        "2379",
+        "8040",
+        "2454"
+      ],
       "unattributed": [],
-      "weighted": 0,
+      "weighted": 2.5,
       "totalWeight": 4,
-      "coreHit": false,
+      "coreHit": true,
       "gate": null,
-      "roles": {},
+      "roles": {
+        "2379": "indicator",
+        "2454": "indirect",
+        "8040": "direct"
+      },
       "signaled": [
         {
-          "code": "2379",
+          "code": "6526",
           "signals": [
-            "vol_surge",
-            "flow_streak_buy"
+            "limit_up"
           ]
         },
         {
-          "code": "2454",
+          "code": "3227",
           "signals": [
-            "flow_turn_buy"
+            "vol_surge"
           ]
         }
       ],
-      "ret1": 0.5,
-      "ret5": 6.6,
-      "ret20": 14.9,
-      "stage": "latent"
+      "ret1": 8.6,
+      "ret5": 14.3,
+      "ret20": 16.9,
+      "stage": "spread",
+      "change": "latent→spread"
     },
     {
       "theme": "mcu",
       "name": "MCU 微控制器",
       "members": 8,
       "anomalies": [
-        "6907"
+        "6202",
+        "6494",
+        "6907",
+        "2436"
       ],
       "attributed": [
-        "6907"
+        "6202",
+        "6494",
+        "6907",
+        "2436"
       ],
       "unattributed": [],
-      "weighted": 1,
+      "weighted": 3.5,
       "totalWeight": 7.5,
       "coreHit": true,
-      "gate": "too_few",
+      "gate": null,
       "roles": {
+        "2436": "indirect",
+        "6202": "direct",
+        "6494": "direct",
         "6907": "direct"
       },
       "signaled": [
         {
-          "code": "6202",
+          "code": "4919",
           "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
-          "code": "5471",
-          "signals": [
-            "flow_streak_buy"
-          ]
-        },
-        {
-          "code": "4952",
-          "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
-          "code": "6494",
-          "signals": [
-            "flow_turn_buy"
-          ]
-        },
-        {
-          "code": "2436",
-          "signals": [
-            "flow_turn_buy"
+            "limit_up"
           ]
         }
       ],
-      "ret1": 1.2,
-      "ret5": 6.8,
-      "ret20": 13.9,
-      "stage": "latent"
+      "ret1": 3.1,
+      "ret5": 11.3,
+      "ret20": 13.2,
+      "stage": "spread",
+      "change": "latent→spread"
     },
     {
       "theme": "quartz-frequency",
@@ -3564,17 +3683,11 @@
           "signals": [
             "flow_streak_buy"
           ]
-        },
-        {
-          "code": "8289",
-          "signals": [
-            "flow_streak_buy"
-          ]
         }
       ],
-      "ret1": -3,
-      "ret5": 3.8,
-      "ret20": 19.5,
+      "ret1": 2.9,
+      "ret5": 8.4,
+      "ret20": 18.9,
       "stage": "latent"
     }
   ],
