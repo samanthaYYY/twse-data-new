@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:22:29.551Z",
+  "generatedAt": "2026-12-23T10:22:42.253Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -1664,8 +1664,7 @@
       "ret1": -9.5,
       "ret5": 1.5,
       "ret20": -3.6,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "abf-substrate",
@@ -2273,8 +2272,7 @@
       "ret1": -0.6,
       "ret5": -3.6,
       "ret20": -11.7,
-      "stage": "spread",
-      "change": "latent→spread"
+      "stage": "spread"
     },
     {
       "theme": "biotech",
@@ -2321,8 +2319,7 @@
       "ret1": 2.5,
       "ret5": 14.2,
       "ret20": 41.7,
-      "stage": "ignite",
-      "change": "latent→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "defense",
@@ -2359,8 +2356,7 @@
       "ret1": -2.5,
       "ret5": 6,
       "ret20": 7.4,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "renewables",
@@ -2446,8 +2442,7 @@
       "ret1": -0.4,
       "ret5": 1.7,
       "ret20": 0.6,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "textile",
@@ -2666,8 +2661,7 @@
       "ret1": -5.7,
       "ret5": 14.6,
       "ret20": 36.7,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "glass-fabric",
@@ -2732,8 +2726,7 @@
       "ret1": -5.7,
       "ret5": 1.8,
       "ret20": 16.7,
-      "stage": "ignite",
-      "change": "overheat→ignite"
+      "stage": "ignite"
     },
     {
       "theme": "pcb-board",
@@ -2905,8 +2898,7 @@
       "ret1": 2.8,
       "ret5": 12.6,
       "ret20": 44.8,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "machine-tools",
@@ -2924,8 +2916,7 @@
       "ret1": -6,
       "ret5": 3.8,
       "ret20": 11.2,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "adv-pkg-equipment",
@@ -2998,8 +2989,7 @@
       "ret1": -4.8,
       "ret5": 3,
       "ret20": 8.5,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "test-inspection-equipment",
@@ -3127,8 +3117,7 @@
       "ret1": -4.5,
       "ret5": 6.3,
       "ret20": 14.5,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "display-driver-ic",
@@ -3184,8 +3173,7 @@
       "ret1": -3.7,
       "ret5": 3.5,
       "ret20": 2.6,
-      "stage": "latent",
-      "change": "spread→latent"
+      "stage": "latent"
     },
     {
       "theme": "network-audio-ic",
@@ -3209,8 +3197,7 @@
       "ret1": -2.9,
       "ret5": 12.1,
       "ret20": 17.8,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "mcu",
@@ -3241,8 +3228,7 @@
       "ret1": -4.1,
       "ret5": 8.4,
       "ret20": 12.6,
-      "stage": "latent",
-      "change": "overheat→latent"
+      "stage": "latent"
     },
     {
       "theme": "quartz-frequency",
