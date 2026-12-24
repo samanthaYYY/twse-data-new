@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T19:17:58.887Z",
+  "generatedAt": "2026-12-24T03:44:12.465Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -2363,8 +2363,7 @@
       "ret1": 2.5,
       "ret5": 14.2,
       "ret20": 41.7,
-      "stage": "overheat",
-      "change": "ignite→overheat"
+      "stage": "overheat"
     },
     {
       "theme": "defense",
