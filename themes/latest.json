@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T10:22:09.953Z",
+  "generatedAt": "2026-12-24T19:14:28.624Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -33,9 +33,9 @@
   "anomalies": [
     {
       "code": "6907",
-      "name": "6907",
+      "name": "雅特力-KY",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -44,6 +44,7 @@
       "kind": "confirm",
       "score": 2.2,
       "tags": [
+        "KY",
         "追高區"
       ],
       "c": 129.5,
@@ -80,9 +81,9 @@
     },
     {
       "code": "4510",
-      "name": "4510",
+      "name": "高鋒",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電機機械",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -312,9 +313,9 @@
     },
     {
       "code": "8050",
-      "name": "8050",
+      "name": "廣積",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -332,9 +333,9 @@
     },
     {
       "code": "6231",
-      "name": "6231",
+      "name": "系微",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -378,9 +379,9 @@
     },
     {
       "code": "6510",
-      "name": "6510",
+      "name": "精測",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "vol_surge_quiet",
         "flow_streak_buy"
@@ -727,9 +728,9 @@
     },
     {
       "code": "6241",
-      "name": "6241",
+      "name": "鑫永洋",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "flow_streak_buy"
@@ -817,9 +818,9 @@
     },
     {
       "code": "5353",
-      "name": "5353",
+      "name": "台林",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -839,9 +840,9 @@
     },
     {
       "code": "7547",
-      "name": "7547",
+      "name": "碩網",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "數位雲端",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -861,9 +862,9 @@
     },
     {
       "code": "6588",
-      "name": "6588",
+      "name": "東典光電",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -884,9 +885,9 @@
     },
     {
       "code": "6841",
-      "name": "6841",
+      "name": "長佳智能",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -903,9 +904,9 @@
     },
     {
       "code": "6898",
-      "name": "6898",
+      "name": "程曦資訊",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -924,9 +925,9 @@
     },
     {
       "code": "6922",
-      "name": "6922",
+      "name": "宸曜",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -969,9 +970,9 @@
     },
     {
       "code": "4534",
-      "name": "4534",
+      "name": "慶騰",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電機機械",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -991,9 +992,9 @@
     },
     {
       "code": "3558",
-      "name": "3558",
+      "name": "神準",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1099,9 +1100,9 @@
     },
     {
       "code": "7805",
-      "name": "7805",
+      "name": "威聯通",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "數位雲端",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -1121,9 +1122,9 @@
     },
     {
       "code": "4174",
-      "name": "4174",
+      "name": "浩鼎",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -1144,9 +1145,9 @@
     },
     {
       "code": "6763",
-      "name": "6763",
+      "name": "綠界科技*",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "數位雲端",
       "signals": [
         "vol_surge",
         "limit_up"
@@ -1166,9 +1167,9 @@
     },
     {
       "code": "6751",
-      "name": "6751",
+      "name": "智聯服務",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1185,9 +1186,9 @@
     },
     {
       "code": "4744",
-      "name": "4744",
+      "name": "皇將",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1223,9 +1224,9 @@
     },
     {
       "code": "7819",
-      "name": "7819",
+      "name": "精誠金融",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1245,9 +1246,9 @@
     },
     {
       "code": "3594",
-      "name": "3594",
+      "name": "磐儀",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1287,6 +1288,56 @@
   "groups": [
     {
       "id": "g-20261224-1",
+      "key": "corr:2105",
+      "method": [
+        "correlation"
+      ],
+      "label": "未知族群：橡膠工業／生技醫療業／鋼鐵工業 等",
+      "theme": null,
+      "members": [
+        "2105",
+        "4142",
+        "2015",
+        "1216",
+        "1402",
+        "2548",
+        "2520",
+        "2880",
+        "6763"
+      ],
+      "heat": 0.86,
+      "breadth": 0.67,
+      "unknown": true,
+      "industries": [
+        "橡膠工業",
+        "生技醫療業",
+        "鋼鐵工業",
+        "食品工業",
+        "紡織纖維",
+        "建材營造",
+        "金融保險業",
+        "數位雲端"
+      ],
+      "avgCorr": 0.67,
+      "relatedThemes": [
+        {
+          "theme": "food",
+          "members": 1
+        },
+        {
+          "theme": "textile",
+          "members": 1
+        },
+        {
+          "theme": "construction",
+          "members": 1
+        }
+      ],
+      "stage": "spread",
+      "earlyRatio": 0
+    },
+    {
+      "id": "g-20261224-2",
       "key": "corr:8046",
       "method": [
         "correlation"
@@ -1298,7 +1349,7 @@
         "4958",
         "1303"
       ],
-      "heat": 0.84,
+      "heat": 0.85,
       "breadth": 0.73,
       "unknown": true,
       "industries": [
@@ -1340,74 +1391,25 @@
       "earlyRatio": 0.33
     },
     {
-      "id": "g-20261224-2",
-      "key": "corr:2105",
-      "method": [
-        "correlation"
-      ],
-      "label": "未知族群：橡膠工業／生技醫療業／鋼鐵工業 等",
-      "theme": null,
-      "members": [
-        "2105",
-        "4142",
-        "2015",
-        "1216",
-        "1402",
-        "2548",
-        "2520",
-        "2880",
-        "6763"
-      ],
-      "heat": 0.83,
-      "breadth": 0.67,
-      "unknown": true,
-      "industries": [
-        "橡膠工業",
-        "生技醫療業",
-        "鋼鐵工業",
-        "食品工業",
-        "紡織纖維",
-        "建材營造",
-        "金融保險業",
-        "未分類"
-      ],
-      "avgCorr": 0.67,
-      "relatedThemes": [
-        {
-          "theme": "food",
-          "members": 1
-        },
-        {
-          "theme": "textile",
-          "members": 1
-        },
-        {
-          "theme": "construction",
-          "members": 1
-        }
-      ],
-      "stage": "spread",
-      "earlyRatio": 0
-    },
-    {
       "id": "g-20261224-3",
       "key": "corr:4510",
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／電腦及週邊設備業",
+      "label": "未知族群：電機機械／電腦及週邊設備業／半導體業",
       "theme": null,
       "members": [
         "4510",
         "2365",
         "6907"
       ],
-      "heat": 0.81,
+      "heat": 0.84,
       "breadth": 0.71,
       "unknown": true,
       "industries": [
-        "未分類",
-        "電腦及週邊設備業"
+        "電機機械",
+        "電腦及週邊設備業",
+        "半導體業"
       ],
       "avgCorr": 0.71,
       "relatedThemes": [
@@ -1440,7 +1442,7 @@
         "1720",
         "3702"
       ],
-      "heat": 0.75,
+      "heat": 0.8,
       "breadth": 0.61,
       "unknown": true,
       "industries": [
@@ -1458,18 +1460,18 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／通信網路業",
+      "label": "未知族群：資訊服務業／通信網路業",
       "theme": null,
       "members": [
         "6231",
         "7819",
         "6416"
       ],
-      "heat": 0.73,
+      "heat": 0.76,
       "breadth": 0.72,
       "unknown": true,
       "industries": [
-        "未分類",
+        "資訊服務業",
         "通信網路業"
       ],
       "avgCorr": 0.72,
@@ -1479,6 +1481,39 @@
     },
     {
       "id": "g-20261224-6",
+      "key": "corr:3596",
+      "method": [
+        "correlation"
+      ],
+      "label": "未知族群：通信網路業／資訊服務業／生技醫療業",
+      "theme": null,
+      "members": [
+        "3596",
+        "6214",
+        "6898",
+        "6841",
+        "2419"
+      ],
+      "heat": 0.56,
+      "breadth": 0.6,
+      "unknown": true,
+      "industries": [
+        "通信網路業",
+        "資訊服務業",
+        "生技醫療業"
+      ],
+      "avgCorr": 0.6,
+      "relatedThemes": [
+        {
+          "theme": "it-security-cloud",
+          "members": 1
+        }
+      ],
+      "stage": "overheat",
+      "earlyRatio": 0.8
+    },
+    {
+      "id": "g-20261224-7",
       "key": "ind:生技醫療業",
       "method": [
         "industry"
@@ -1490,45 +1525,15 @@
         "4142",
         "6446",
         "1720",
-        "6472"
-      ],
-      "heat": 0.49,
-      "breadth": 0.23,
-      "stage": "spread",
-      "earlyRatio": 0.4
-    },
-    {
-      "id": "g-20261224-7",
-      "key": "corr:3596",
-      "method": [
-        "correlation"
-      ],
-      "label": "未知族群：通信網路業／資訊服務業／未分類",
-      "theme": null,
-      "members": [
-        "3596",
-        "6214",
-        "6898",
         "6841",
-        "2419"
+        "6472",
+        "4174",
+        "4744"
       ],
-      "heat": 0.48,
-      "breadth": 0.6,
-      "unknown": true,
-      "industries": [
-        "通信網路業",
-        "資訊服務業",
-        "未分類"
-      ],
-      "avgCorr": 0.6,
-      "relatedThemes": [
-        {
-          "theme": "it-security-cloud",
-          "members": 1
-        }
-      ],
+      "heat": 0.55,
+      "breadth": 0.17,
       "stage": "overheat",
-      "earlyRatio": 0.8
+      "earlyRatio": 0.5
     },
     {
       "id": "g-20261224-8",
@@ -1542,7 +1547,7 @@
         "1301",
         "1303"
       ],
-      "heat": 0.45,
+      "heat": 0.54,
       "breadth": 0.43,
       "stage": "spread",
       "earlyRatio": 0
