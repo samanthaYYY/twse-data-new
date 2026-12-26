@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T19:14:28.624Z",
+  "generatedAt": "2026-12-26T14:26:13.205Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -262,8 +262,12 @@
       "ret5": 35.9,
       "vr": 5.09,
       "flow5": 11201,
-      "themes": [],
-      "attributedThemes": []
+      "themes": [
+        "network-equipment-pqc"
+      ],
+      "attributedThemes": [
+        "network-equipment-pqc"
+      ]
     },
     {
       "code": "4142",
@@ -643,8 +647,12 @@
       "ret5": 10,
       "vr": 1.15,
       "flow5": 1141,
-      "themes": [],
-      "attributedThemes": []
+      "themes": [
+        "defense"
+      ],
+      "attributedThemes": [
+        "defense"
+      ]
     },
     {
       "code": "4958",
@@ -1009,8 +1017,12 @@
       "ret5": 33.1,
       "vr": 3.66,
       "flow5": 1455,
-      "themes": [],
-      "attributedThemes": []
+      "themes": [
+        "network-equipment-pqc"
+      ],
+      "attributedThemes": [
+        "network-equipment-pqc"
+      ]
     },
     {
       "code": "6472",
@@ -1219,8 +1231,12 @@
       "ret5": 11.1,
       "vr": 2.26,
       "flow5": 973,
-      "themes": [],
-      "attributedThemes": []
+      "themes": [
+        "network-equipment-pqc"
+      ],
+      "attributedThemes": [
+        "network-equipment-pqc"
+      ]
     },
     {
       "code": "7819",
@@ -1305,7 +1321,7 @@
         "2880",
         "6763"
       ],
-      "heat": 0.86,
+      "heat": 0.87,
       "breadth": 0.67,
       "unknown": true,
       "industries": [
@@ -1349,7 +1365,7 @@
         "4958",
         "1303"
       ],
-      "heat": 0.85,
+      "heat": 0.86,
       "breadth": 0.73,
       "unknown": true,
       "industries": [
@@ -1403,7 +1419,7 @@
         "2365",
         "6907"
       ],
-      "heat": 0.84,
+      "heat": 0.85,
       "breadth": 0.71,
       "unknown": true,
       "industries": [
@@ -1442,7 +1458,7 @@
         "1720",
         "3702"
       ],
-      "heat": 0.8,
+      "heat": 0.81,
       "breadth": 0.61,
       "unknown": true,
       "industries": [
@@ -1467,7 +1483,7 @@
         "7819",
         "6416"
       ],
-      "heat": 0.76,
+      "heat": 0.78,
       "breadth": 0.72,
       "unknown": true,
       "industries": [
@@ -1494,7 +1510,7 @@
         "6841",
         "2419"
       ],
-      "heat": 0.56,
+      "heat": 0.57,
       "breadth": 0.6,
       "unknown": true,
       "industries": [
@@ -1505,6 +1521,10 @@
       "avgCorr": 0.6,
       "relatedThemes": [
         {
+          "theme": "network-equipment-pqc",
+          "members": 1
+        },
+        {
           "theme": "it-security-cloud",
           "members": 1
         }
@@ -1514,6 +1534,23 @@
     },
     {
       "id": "g-20261224-7",
+      "key": "theme:petrochem",
+      "method": [
+        "kb_theme"
+      ],
+      "label": "塑化",
+      "theme": "petrochem",
+      "members": [
+        "1301",
+        "1303"
+      ],
+      "heat": 0.55,
+      "breadth": 0.43,
+      "stage": "spread",
+      "earlyRatio": 0
+    },
+    {
+      "id": "g-20261224-8",
       "key": "ind:生技醫療業",
       "method": [
         "industry"
@@ -1530,27 +1567,10 @@
         "4174",
         "4744"
       ],
-      "heat": 0.55,
+      "heat": 0.54,
       "breadth": 0.17,
       "stage": "overheat",
       "earlyRatio": 0.5
-    },
-    {
-      "id": "g-20261224-8",
-      "key": "theme:petrochem",
-      "method": [
-        "kb_theme"
-      ],
-      "label": "塑化",
-      "theme": "petrochem",
-      "members": [
-        "1301",
-        "1303"
-      ],
-      "heat": 0.54,
-      "breadth": 0.43,
-      "stage": "spread",
-      "earlyRatio": 0
     }
   ],
   "themeStatus": [
@@ -2311,15 +2331,21 @@
     {
       "theme": "defense",
       "name": "國防軍工",
-      "members": 5,
-      "anomalies": [],
-      "attributed": [],
+      "members": 7,
+      "anomalies": [
+        "6753"
+      ],
+      "attributed": [
+        "6753"
+      ],
       "unattributed": [],
-      "weighted": 0,
-      "totalWeight": 5,
-      "coreHit": false,
-      "gate": null,
-      "roles": {},
+      "weighted": 1,
+      "totalWeight": 7,
+      "coreHit": true,
+      "gate": "too_few",
+      "roles": {
+        "6753": "direct"
+      },
       "signaled": [
         {
           "code": "3004",
@@ -2328,9 +2354,9 @@
           ]
         }
       ],
-      "ret1": -1.1,
-      "ret5": 3.6,
-      "ret20": 2.8,
+      "ret1": -0.3,
+      "ret5": 4.6,
+      "ret20": 6.1,
       "stage": "latent"
     },
     {
@@ -3271,7 +3297,70 @@
       "ret5": -4.3,
       "ret20": 5.9,
       "stage": "latent"
+    },
+    {
+      "theme": "network-equipment-pqc",
+      "name": "網通設備／PQC",
+      "members": 10,
+      "anomalies": [
+        "3596",
+        "3380",
+        "3558"
+      ],
+      "attributed": [
+        "3596",
+        "3380",
+        "3558"
+      ],
+      "unattributed": [],
+      "weighted": 3,
+      "totalWeight": 9.5,
+      "coreHit": true,
+      "gate": null,
+      "roles": {
+        "3380": "direct",
+        "3558": "direct",
+        "3596": "direct"
+      },
+      "signaled": [
+        {
+          "code": "5388",
+          "signals": [
+            "vol_surge",
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6285",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        },
+        {
+          "code": "6263",
+          "signals": [
+            "vol_surge"
+          ]
+        },
+        {
+          "code": "6245",
+          "signals": [
+            "vol_surge"
+          ]
+        },
+        {
+          "code": "2345",
+          "signals": [
+            "flow_streak_buy"
+          ]
+        }
+      ],
+      "ret1": -0.2,
+      "ret5": 17.8,
+      "ret20": 44.6,
+      "stage": "overheat"
     }
   ],
+  "stageBase": null,
   "kbWarnings": []
 }
