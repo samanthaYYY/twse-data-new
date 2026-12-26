@@ -1,7 +1,7 @@
 {
   "schema": "themes-kb",
   "v": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "_說明": "題材卡。status：candidate 候選（程式或 Claude 提案，待確認）／active 活躍／archived 封存。role：indicator 指標股／direct 直接受惠／indirect 間接受惠／concept 概念。初版內容整理自 2026/09 SEMICON 研究與題材討論，代號請再確認；程式會自動檢查代號是否存在於全市場資料。 category：tech 科技／non-tech 非科技，只用於分類閱讀，不影響計算。 角色判定四問（2026/10 起）：1 現在有營收嗎；2 產品在量產、送樣還是研發；3 有沒有硬性證據；4 多久會反映在財報。direct＝已量產且營收占比明顯；indirect＝有營收但占比小或屬間接環節；concept＝研發、送樣、認證中，尚無營收；indicator＝市場用來判斷題材熱度的指標股，與營收占比無關。 選填欄位：exposure（營收曝險 high／low／none／unknown）、asOf（判定日期）、source（判定依據）。asOf 超過半年或出現送樣通過、接單等新聞時，應重新判定。同一檔股票可以屬於多張題材卡，各卡角色獨立判定。",
   "themes": [
     {
@@ -1046,9 +1046,32 @@
           "code": "3004",
           "role": "direct",
           "note": "豐達科"
+        },
+        {
+          "code": "6753",
+          "role": "direct",
+          "note": "龍德造船，軍艦與無人艇；前三季毛利率 37.4%、EPS 9.13；11 月營收年減 41.6%（認列時點）",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "工商時報 2026-12-24"
+        },
+        {
+          "code": "2208",
+          "role": "direct",
+          "note": "台船，潛艦與艦艇國造，爭取無人艇標案；11 月營收年增 51.3%",
+          "exposure": "unknown",
+          "asOf": "2026-12-26",
+          "source": "ETtoday 無人艇標案報導；market/companies.json"
         }
       ],
-      "_說明": "政策與國防預算驅動"
+      "_說明": "政策與國防預算驅動",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "evidence": "semi-hard",
+          "note": "補造船成員龍德造船、台船。12/23 雷達出現龍德造船、振曜、漢翔共動群（點火）；催化為無人艇標案（2026–2031 約 296.6 億元建造 1,320 艘）（工商時報 2026-12-24）"
+        }
+      ]
     },
     {
       "id": "renewables",
@@ -3397,6 +3420,111 @@
         }
       ],
       "category": "tech"
+    },
+    {
+      "id": "network-equipment-pqc",
+      "name": "網通設備／PQC",
+      "aliases": [
+        "PQC 網通",
+        "後量子密碼",
+        "寬頻設備",
+        "FWA",
+        "CPE"
+      ],
+      "status": "candidate",
+      "stage": null,
+      "evidence": "semi-hard",
+      "category": "tech",
+      "_說明": "角色依「網通設備營收」判定（四問）；PQC 換機屬題材，各公司尚未揭露 PQC 營收，中磊自述大規模導入需數年。網通 IC（瑞昱、達發）另見「網通與消費 IC」卡。",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "evidence": "semi-hard",
+          "note": "12/14 NSA 推動 CNSA 2.0、PQC 換機題材首波；12/18 中磊法說（Cable、5G FWA 營收倍增、客戶付空運趕貨）；12/21–12/22 網通股兩日漲停潮。週漲幅（12/18→12/24）中磊 +42%、智易 +32.5%、神準 +21%、合勤控 +18%；成員 11 月營收年增多數為正。雷達先前因無題材卡而歸入混雜的未知族群（工商時報 2026-12-21、2026-12-22）"
+        }
+      ],
+      "members": [
+        {
+          "code": "5388",
+          "role": "indicator",
+          "note": "中磊，寬頻閘道器、Cable、5G FWA；11 月營收年增 55%；PQC 從中小企業產品切入",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21、TVBS 2026-12-22）"
+        },
+        {
+          "code": "3596",
+          "role": "direct",
+          "note": "智易，寬頻固網閘道器、Wi-Fi 7／8、50G PON；11 月營收年增 8.7%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21）；NSA CNSA 2.0 時程（旺得富 2026-12-14）；11 月營收（market/companies.json）"
+        },
+        {
+          "code": "6285",
+          "role": "direct",
+          "note": "啟碁，5G FWA、衛星地面終端、交換器；11 月營收年增 98%；同屬低軌衛星卡",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21）；NSA CNSA 2.0 時程（旺得富 2026-12-14）；11 月營收（market/companies.json）"
+        },
+        {
+          "code": "3704",
+          "role": "direct",
+          "note": "合勤控，企業網通與資安設備，旗下勤晁推出後量子保密器；11 月營收年增 78.5%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "工商時報 2026-12-22"
+        },
+        {
+          "code": "4906",
+          "role": "direct",
+          "note": "正文，網通設備代工；11 月營收年增 52.7%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21）；NSA CNSA 2.0 時程（旺得富 2026-12-14）；11 月營收（market/companies.json）"
+        },
+        {
+          "code": "3380",
+          "role": "direct",
+          "note": "明泰，交換器與網通設備；11 月營收年增 29.5%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21）；NSA CNSA 2.0 時程（旺得富 2026-12-14）；11 月營收（market/companies.json）"
+        },
+        {
+          "code": "3558",
+          "role": "direct",
+          "note": "神準，企業網通設備；11 月營收年增 47.9%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "中磊法說（工商時報 2026-12-21）；NSA CNSA 2.0 時程（旺得富 2026-12-14）；11 月營收（market/companies.json）"
+        },
+        {
+          "code": "6263",
+          "role": "direct",
+          "note": "普萊德，工業級網通與 PQC 資安閘道器；11 月營收年增 28.8%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "工商時報 2026-12-22"
+        },
+        {
+          "code": "6245",
+          "role": "direct",
+          "note": "立端，網通安全平台與 uCPE，資安應用約占營收七成；11 月營收年增 67.4%",
+          "exposure": "high",
+          "asOf": "2026-12-26",
+          "source": "旺得富 2026-12-14；candidate-research 2026-12-24"
+        },
+        {
+          "code": "2345",
+          "role": "indirect",
+          "note": "智邦，資料中心高階交換器，導入抗量子加密韌體；主業為 AI 交換器，PQC 只是附加；12 月 BIS 名稱事件",
+          "exposure": "low",
+          "asOf": "2026-12-26",
+          "source": "旺得富 2026-12-14；工商時報 2026-12-22"
+        }
+      ]
     }
   ]
 }
