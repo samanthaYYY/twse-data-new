@@ -2,7 +2,7 @@
   "schema": "themes-latest",
   "v": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:21:14.344Z",
+  "generatedAt": "2026-12-29T20:28:27.830Z",
   "historyDays": 61,
   "dataReady": {
     "vr": true,
@@ -33,9 +33,9 @@
   "anomalies": [
     {
       "code": "6727",
-      "name": "6727",
+      "name": "亞泰金屬",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電子零組件業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout",
@@ -57,9 +57,9 @@
     },
     {
       "code": "8937",
-      "name": "8937",
+      "name": "合騏*",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "其他",
       "signals": [
         "flow_turn_buy",
         "vol_surge",
@@ -101,9 +101,9 @@
     },
     {
       "code": "5483",
-      "name": "5483",
+      "name": "中美晶",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -179,9 +179,9 @@
     },
     {
       "code": "4174",
-      "name": "4174",
+      "name": "浩鼎",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "vol_surge_quiet",
         "flow_turn_buy"
@@ -223,9 +223,9 @@
     },
     {
       "code": "3211",
-      "name": "3211",
+      "name": "順達",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "low_base_breakout",
         "vol_surge",
@@ -271,9 +271,9 @@
     },
     {
       "code": "8358",
-      "name": "8358",
+      "name": "金居",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電子零組件業",
       "signals": [
         "flow_turn_buy",
         "limit_up",
@@ -298,9 +298,9 @@
     },
     {
       "code": "3374",
-      "name": "3374",
+      "name": "精材",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
         "limit_up",
@@ -394,9 +394,9 @@
     },
     {
       "code": "5347",
-      "name": "5347",
+      "name": "世界",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
         "low_base_breakout"
@@ -502,9 +502,9 @@
     },
     {
       "code": "6870",
-      "name": "6870",
+      "name": "騰雲",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "數位雲端",
       "signals": [
         "low_base_breakout",
         "vol_surge"
@@ -566,9 +566,9 @@
     },
     {
       "code": "3707",
-      "name": "3707",
+      "name": "漢磊",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "low_base_breakout",
         "vol_surge"
@@ -652,9 +652,9 @@
     },
     {
       "code": "7819",
-      "name": "7819",
+      "name": "精誠金融",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -675,9 +675,9 @@
     },
     {
       "code": "4931",
-      "name": "4931",
+      "name": "新盛力",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "low_base_breakout",
         "limit_up"
@@ -701,9 +701,9 @@
     },
     {
       "code": "8099",
-      "name": "8099",
+      "name": "大世科",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -725,9 +725,9 @@
     },
     {
       "code": "3363",
-      "name": "3363",
+      "name": "上詮",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -818,9 +818,9 @@
     },
     {
       "code": "4908",
-      "name": "4908",
+      "name": "前鼎",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -840,9 +840,9 @@
     },
     {
       "code": "4979",
-      "name": "4979",
+      "name": "華星光",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -866,9 +866,9 @@
     },
     {
       "code": "5490",
-      "name": "5490",
+      "name": "同亨",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "電腦及週邊設備業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -886,9 +886,9 @@
     },
     {
       "code": "7767",
-      "name": "7767",
+      "name": "仁大資訊",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -910,9 +910,9 @@
     },
     {
       "code": "3234",
-      "name": "3234",
+      "name": "光環",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -932,9 +932,9 @@
     },
     {
       "code": "6590",
-      "name": "6590",
+      "name": "普鴻",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1020,9 +1020,9 @@
     },
     {
       "code": "4971",
-      "name": "4971",
+      "name": "IET-KY",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1030,6 +1030,7 @@
       "kind": "confirm",
       "score": 1.6,
       "tags": [
+        "KY",
         "低基期"
       ],
       "c": 276.5,
@@ -1042,9 +1043,9 @@
     },
     {
       "code": "6221",
-      "name": "6221",
+      "name": "晉泰",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1062,9 +1063,9 @@
     },
     {
       "code": "4991",
-      "name": "4991",
+      "name": "環宇-KY",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1072,6 +1073,7 @@
       "kind": "confirm",
       "score": 1.6,
       "tags": [
+        "KY",
         "低基期"
       ],
       "c": 227,
@@ -1129,9 +1131,9 @@
     },
     {
       "code": "8089",
-      "name": "8089",
+      "name": "康全電訊",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1173,9 +1175,9 @@
     },
     {
       "code": "6140",
-      "name": "6140",
+      "name": "訊達電腦",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "資訊服務業",
       "signals": [
         "flow_turn_buy",
         "limit_up"
@@ -1333,9 +1335,9 @@
     },
     {
       "code": "6470",
-      "name": "6470",
+      "name": "宇智",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "通信網路業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1355,9 +1357,9 @@
     },
     {
       "code": "3680",
-      "name": "3680",
+      "name": "家登",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "半導體業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1378,9 +1380,9 @@
     },
     {
       "code": "4744",
-      "name": "4744",
+      "name": "皇將",
       "mkt": "O",
-      "industry": "未分類",
+      "industry": "生技醫療業",
       "signals": [
         "vol_surge_quiet"
       ],
@@ -1403,7 +1405,7 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／電腦及週邊設備業／光電業 等",
+      "label": "未知族群：電子零組件業／電腦及週邊設備業／光電業 等",
       "theme": null,
       "members": [
         "6727",
@@ -1428,15 +1430,14 @@
         "3707",
         "3605"
       ],
-      "heat": 0.96,
+      "heat": 0.97,
       "breadth": 0.75,
       "unknown": true,
       "industries": [
-        "未分類",
+        "電子零組件業",
         "電腦及週邊設備業",
         "光電業",
         "半導體業",
-        "電子零組件業",
         "通信網路業"
       ],
       "avgCorr": 0.75,
@@ -1471,18 +1472,18 @@
       "method": [
         "correlation"
       ],
-      "label": "未知族群：未分類／鋼鐵工業／電子零組件業",
+      "label": "未知族群：其他／鋼鐵工業／電子零組件業",
       "theme": null,
       "members": [
         "8937",
         "2033",
         "2385"
       ],
-      "heat": 0.81,
+      "heat": 0.79,
       "breadth": 0.58,
       "unknown": true,
       "industries": [
-        "未分類",
+        "其他",
         "鋼鐵工業",
         "電子零組件業"
       ],
@@ -1510,6 +1511,24 @@
     },
     {
       "id": "g-20261229-4",
+      "key": "theme:silicon-wafer",
+      "method": [
+        "kb_theme"
+      ],
+      "label": "矽晶圓",
+      "theme": "silicon-wafer",
+      "members": [
+        "5483",
+        "3016",
+        "5434"
+      ],
+      "heat": 0.73,
+      "breadth": 0.31,
+      "stage": "overheat",
+      "earlyRatio": 0.33
+    },
+    {
+      "id": "g-20261229-5",
       "key": "corr:5434",
       "method": [
         "correlation"
@@ -1521,7 +1540,7 @@
         "6937",
         "2397"
       ],
-      "heat": 0.72,
+      "heat": 0.7,
       "breadth": 0.57,
       "unknown": true,
       "industries": [
@@ -1544,24 +1563,6 @@
       "earlyRatio": 0.67
     },
     {
-      "id": "g-20261229-5",
-      "key": "theme:silicon-wafer",
-      "method": [
-        "kb_theme"
-      ],
-      "label": "矽晶圓",
-      "theme": "silicon-wafer",
-      "members": [
-        "5483",
-        "3016",
-        "5434"
-      ],
-      "heat": 0.72,
-      "breadth": 0.31,
-      "stage": "overheat",
-      "earlyRatio": 0.33
-    },
-    {
       "id": "g-20261229-6",
       "key": "theme:energy-storage",
       "method": [
@@ -1573,18 +1574,47 @@
         "3211",
         "4931"
       ],
-      "heat": 0.69,
+      "heat": 0.7,
       "breadth": 0.57,
       "stage": "overheat",
       "earlyRatio": 0
     },
     {
       "id": "g-20261229-7",
+      "key": "corr:5388",
+      "method": [
+        "correlation"
+      ],
+      "label": "網通設備／PQC（共動）",
+      "theme": "network-equipment-pqc",
+      "members": [
+        "5388",
+        "3596",
+        "6470"
+      ],
+      "heat": 0.64,
+      "breadth": 0.71,
+      "unknown": false,
+      "industries": [
+        "通信網路業"
+      ],
+      "avgCorr": 0.71,
+      "relatedThemes": [
+        {
+          "theme": "network-equipment-pqc",
+          "members": 2
+        }
+      ],
+      "stage": "overheat",
+      "earlyRatio": 0.67
+    },
+    {
+      "id": "g-20261229-8",
       "key": "corr:1597",
       "method": [
         "correlation"
       ],
-      "label": "未知族群：電機機械／未分類／其他電子業",
+      "label": "未知族群：電機機械／半導體業／其他 等",
       "theme": null,
       "members": [
         "1597",
@@ -1595,12 +1625,13 @@
         "7777",
         "2464"
       ],
-      "heat": 0.68,
+      "heat": 0.63,
       "breadth": 0.65,
       "unknown": true,
       "industries": [
         "電機機械",
-        "未分類",
+        "半導體業",
+        "其他",
         "其他電子業"
       ],
       "avgCorr": 0.65,
@@ -1624,36 +1655,6 @@
       ],
       "stage": "overheat",
       "earlyRatio": 0.71
-    },
-    {
-      "id": "g-20261229-8",
-      "key": "corr:5388",
-      "method": [
-        "correlation"
-      ],
-      "label": "網通設備／PQC（共動）",
-      "theme": "network-equipment-pqc",
-      "members": [
-        "5388",
-        "3596",
-        "6470"
-      ],
-      "heat": 0.68,
-      "breadth": 0.71,
-      "unknown": false,
-      "industries": [
-        "通信網路業",
-        "未分類"
-      ],
-      "avgCorr": 0.71,
-      "relatedThemes": [
-        {
-          "theme": "network-equipment-pqc",
-          "members": 2
-        }
-      ],
-      "stage": "overheat",
-      "earlyRatio": 0.67
     }
   ],
   "themeStatus": [
